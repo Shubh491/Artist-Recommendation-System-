@@ -1,0 +1,2045 @@
+_id,name,genre,popularity,song,normalized_name
+1,Taylor Swift,Hollywood,9.8,Love Story,Taylor Swift
+2,Taylor Swift,Hollywood,9.8,Blank Space,Taylor Swift
+3,Taylor Swift,Hollywood,9.8,You Belong with Me,Taylor Swift
+4,A. R. Rahman,Bollywood,9.7,Jai Ho,A. R. Rahman
+5,A. R. Rahman,Bollywood,9.7,Dil Se Re,A. R. Rahman
+6,A. R. Rahman,Bollywood,9.7,Kun Faya Kun,A. R. Rahman
+7,Ed Sheeran,Hollywood,9.4,Shape of You,Ed Sheeran
+8,Ed Sheeran,Hollywood,9.4,Perfect,Ed Sheeran
+9,Ed Sheeran,Hollywood,9.4,Thinking Out Loud,Ed Sheeran
+10,Arijit Singh,Bollywood,9.5,Tum Hi Ho,Arijit Singh
+11,Arijit Singh,Bollywood,9.5,Channa Mereya,Arijit Singh
+12,Arijit Singh,Bollywood,9.5,Raabta,Arijit Singh
+13,Shreya Ghoshal,Bollywood,9.6,Sun Raha Hai Na Tu,Shreya Ghoshal
+14,Shreya Ghoshal,Bollywood,9.6,Teri Ore,Shreya Ghoshal
+15,Shreya Ghoshal,Bollywood,9.6,Manwa Laage,Shreya Ghoshal
+16,Rihanna,Hollywood,9.3,Umbrella,Rihanna
+17,Rihanna,Hollywood,9.3,Diamonds,Rihanna
+18,Rihanna,Hollywood,9.3,We Found Love,Rihanna
+19,Sonu Nigam,Bollywood,9.4,Abhi Mujh Mein Kahin,Sonu Nigam
+20,Sonu Nigam,Bollywood,9.4,Kal Ho Naa Ho,Sonu Nigam
+21,Sonu Nigam,Bollywood,9.4,Suraj Hua Maddham,Sonu Nigam
+22,Beyoncé,Hollywood,9.5,Halo,Beyoncé
+23,Beyoncé,Hollywood,9.5,Single Ladies,Beyoncé
+24,Beyoncé,Hollywood,9.5,Drunk in Love,Beyoncé
+25,Neha Kakkar,Bollywood,9,Garmi,Neha Kakkar
+26,Neha Kakkar,Bollywood,9,Aankh Marey,Neha Kakkar
+27,Neha Kakkar,Bollywood,9,Dilbar,Neha Kakkar
+28,Billie Eilish,Hollywood,9.2,Bad Guy,Billie Eilish
+29,Billie Eilish,Hollywood,9.2,Ocean Eyes,Billie Eilish
+30,Billie Eilish,Hollywood,9.2,Everything I Wanted,Billie Eilish
+31,Katy Perry,Hollywood,9.1,Firework,Katy Perry
+32,Katy Perry,Hollywood,9.1,Dark Horse,Katy Perry
+33,Katy Perry,Hollywood,9.1,Roar,Katy Perry
+34,Armaan Malik,Bollywood,8.9,Main Hoon Hero Tera,Armaan Malik
+35,Armaan Malik,Bollywood,8.9,Bol Do Na Zara,Armaan Malik
+36,Armaan Malik,Bollywood,8.9,Wajah Tum Ho,Armaan Malik
+37,Shawn Mendes,Hollywood,9.2,Treat You Better,Shawn Mendes
+38,Shawn Mendes,Hollywood,9.2,Stitches,Shawn Mendes
+39,Shawn Mendes,Hollywood,9.2,In My Blood,Shawn Mendes
+40,Lata Mangeshkar,Bollywood,9.9,Lag Jaa Gale,Lata Mangeshkar
+41,Lata Mangeshkar,Bollywood,9.9,Tere Bina Zindagi Se,Lata Mangeshkar
+42,Lata Mangeshkar,Bollywood,9.9,Ajeeb Dastan Hai Yeh,Lata Mangeshkar
+43,Adele,Hollywood,9.6,Hello,Adele
+44,Adele,Hollywood,9.6,Rolling in the Deep,Adele
+45,Adele,Hollywood,9.6,Someone Like You,Adele
+46,Mohit Chauhan,Bollywood,9.2,Tum Se Hi,Mohit Chauhan
+47,Mohit Chauhan,Bollywood,9.2,Phir Se Udd Chala,Mohit Chauhan
+48,Mohit Chauhan,Bollywood,9.2,Masakali,Mohit Chauhan
+49,The Weeknd,Hollywood,9.3,Blinding Lights,The Weeknd
+50,The Weeknd,Hollywood,9.3,Save Your Tears,The Weeknd
+51,The Weeknd,Hollywood,9.3,Can't Feel My Face,The Weeknd
+52,Shakira,Hollywood,9.4,Waka Waka,Shakira
+53,Shakira,Hollywood,9.4,Hips Don't Lie,Shakira
+54,Shakira,Hollywood,9.4,"Whenever, Wherever",Shakira
+55,Zayn Malik,Hollywood,9,Pillowtalk,Zayn Malik
+56,Zayn Malik,Hollywood,9,Dusk Till Dawn,Zayn Malik
+57,Zayn Malik,Hollywood,9,Like I Would,Zayn Malik
+58,Arjun Kanungo,Bollywood,8.7,Baaki Baatein Peene Baad,Arjun Kanungo
+59,Arjun Kanungo,Bollywood,8.7,Fursat,Arjun Kanungo
+60,Arjun Kanungo,Bollywood,8.7,Gallan Tipsiyaan,Arjun Kanungo
+61,Atif Aslam,Bollywood,9.1,Tera Hone Laga Hoon,Atif Aslam
+62,Atif Aslam,Bollywood,9.1,Jeene Laga Hoon,Atif Aslam
+63,Atif Aslam,Bollywood,9.1,Pehli Nazar Mein,Atif Aslam
+64,Justin Bieber,Hollywood,9.3,Sorry,Justin Bieber
+65,Justin Bieber,Hollywood,9.3,Love Yourself,Justin Bieber
+66,Justin Bieber,Hollywood,9.3,Baby,Justin Bieber
+67,Yo Yo Honey Singh,Bollywood,8.8,Desi Kalakaar,Yo Yo Honey Singh
+68,Yo Yo Honey Singh,Bollywood,8.8,Angreji Beat,Yo Yo Honey Singh
+69,Yo Yo Honey Singh,Bollywood,8.8,Lungi Dance,Yo Yo Honey Singh
+70,Camila Cabello,Hollywood,9.1,Havana,Camila Cabello
+71,Camila Cabello,Hollywood,9.1,Señorita,Camila Cabello
+72,Camila Cabello,Hollywood,9.1,Never Be the Same,Camila Cabello
+73,Guru Randhawa,Bollywood,8.6,Lahore,Guru Randhawa
+74,Guru Randhawa,Bollywood,8.6,High Rated Gabru,Guru Randhawa
+75,Guru Randhawa,Bollywood,8.6,Suit Suit,Guru Randhawa
+76,Selena Gomez,Hollywood,9,Come & Get It,Selena Gomez
+77,Selena Gomez,Hollywood,9,Lose You to Love Me,Selena Gomez
+78,Selena Gomez,Hollywood,9,Good for You,Selena Gomez
+79,Badshah,Bollywood,8.5,DJ Waley Babu,Badshah
+80,Badshah,Bollywood,8.5,Mercy,Badshah
+81,Badshah,Bollywood,8.5,Genda Phool,Badshah
+82,Charlie Puth,Hollywood,9.2,Attention,Charlie Puth
+83,Charlie Puth,Hollywood,9.2,We Don't Talk Anymore,Charlie Puth
+84,Charlie Puth,Hollywood,9.2,One Call Away,Charlie Puth
+85,Jubin Nautiyal,Bollywood,9,Humnava Mere,Jubin Nautiyal
+86,Jubin Nautiyal,Bollywood,9,Tum Hi Aana,Jubin Nautiyal
+87,Jubin Nautiyal,Bollywood,9,Bewafa Tera Masoom Chehra,Jubin Nautiyal
+88,Maroon 5,Hollywood,9.5,Sugar,Maroon 5
+89,Maroon 5,Hollywood,9.5,Girls Like You,Maroon 5
+90,Maroon 5,Hollywood,9.5,Memories,Maroon 5
+91,Pritam,Bollywood,9.2,Badtameez Dil,Pritam
+92,Pritam,Bollywood,9.2,Agar Tum Saath Ho,Pritam
+93,Pritam,Bollywood,9.2,Dhoom Machale,Pritam
+94,Dua Lipa,Hollywood,9.4,Levitating,Dua Lipa
+95,Dua Lipa,Hollywood,9.4,Don't Start Now,Dua Lipa
+96,Dua Lipa,Hollywood,9.4,New Rules,Dua Lipa
+97,KK,Bollywood,9.3,Tadap Tadap,Kk
+98,KK,Bollywood,9.3,Khuda Jaane,Kk
+99,KK,Bollywood,9.3,Aankhon Mein Teri,Kk
+100,Lady Gaga,Hollywood,9.7,Bad Romance,Lady Gaga
+101,Akon,Hollywood,9,Lonely,Akon
+102,Akon,Hollywood,9,Right Now {Na Na Na},Akon
+103,Shawn Mendes,Hollywood,9.2,Stitches,Shawn Mendes
+104,Shawn Mendes,Hollywood,9.2,In My Blood,Shawn Mendes
+105,Shawn Mendes,Hollywood,9.2,There's Nothing Holdin' Me Back,Shawn Mendes
+106,Katy Perry,Hollywood,9.3,Roar,Katy Perry
+107,Katy Perry,Hollywood,9.3,Firework,Katy Perry
+108,Katy Perry,Hollywood,9.3,Dark Horse,Katy Perry
+109,Badshah,Bollywood,8.5,Kala Chashma,Badshah
+110,Badshah,Bollywood,8.5,Kar Gayi Chull,Badshah
+111,Yo Yo Honey Singh,Bollywood,8.8,Brown Rang,Yo Yo Honey Singh
+112,Neha Kakkar,Bollywood,9,Coca Cola,Neha Kakkar
+113,Neha Kakkar,Bollywood,9,Kala Chashma,Neha Kakkar
+114,Neha Kakkar,Bollywood,9,O Saki Saki,Neha Kakkar
+115,Arijit Singh,Bollywood,9.5,Kabira,Arijit Singh
+116,Arijit Singh,Bollywood,9.5,Phir Le Aya Dil,Arijit Singh
+117,Guru Randhawa,Bollywood,8.6,Ban Ja Rani,Guru Randhawa
+118,Guru Randhawa,Bollywood,8.6,Made in India,Guru Randhawa
+119,Maroon 5,Hollywood,9.5,Moves Like Jagger,Maroon 5
+120,Justin Bieber,Hollywood,9.3,What Do You Mean?,Justin Bieber
+121,Atif Aslam,Bollywood,9.1,Tera Ban Jaunga,Atif Aslam
+122,Atif Aslam,Bollywood,9.1,Dil Diyan Gallan,Atif Aslam
+123,A. R. Rahman,Bollywood,9.7,Maa Tujhe Salaam,A. R. Rahman
+124,Ed Sheeran,Hollywood,9.4,I See Fire,Ed Sheeran
+125,Charlie Puth,Hollywood,9.2,Marvin Gaye,Charlie Puth
+126,Lady Gaga,Hollywood,9.7,Poker Face,Lady Gaga
+127,Shreya Ghoshal,Bollywood,9.6,Deewani Mastani,Shreya Ghoshal
+128,Mohit Chauhan,Bollywood,9.2,Dooba Dooba,Mohit Chauhan
+129,Shakira,Hollywood,9.4,La Tortura,Shakira
+130,Shakira,Hollywood,9.4,She Wolf,Shakira
+131,Rihanna,Hollywood,9.3,Work,Rihanna
+132,Rihanna,Hollywood,9.3,Rude Boy,Rihanna
+133,Selena Gomez,Hollywood,9,The Heart Wants What It Wants,Selena Gomez
+134,Sonu Nigam,Bollywood,9.4,Tum Jo Mil Gaye Ho,Sonu Nigam
+135,Sonu Nigam,Bollywood,9.4,Main Agar Kahoon,Sonu Nigam
+136,Shawn Mendes,Hollywood,9.2,Treat You Better,Shawn Mendes
+137,The Weeknd,Hollywood,9.3,The Hills,The Weeknd
+138,Dua Lipa,Hollywood,9.4,Physical,Dua Lipa
+139,Camila Cabello,Hollywood,9.1,Crying in the Club,Camila Cabello
+140,Camila Cabello,Hollywood,9.1,Havana,Camila Cabello
+141,Zayn Malik,Hollywood,9,Pillowtalk,Zayn Malik
+142,Himesh Reshammiya,Bollywood,8.9,Tera Suroor,Himesh Reshammiya
+143,Himesh Reshammiya,Bollywood,8.9,Aap Ka Suroor,Himesh Reshammiya
+144,Karan Aujla,Bollywood,8.8,Lafaafe,Karan Aujla
+145,Karan Aujla,Bollywood,8.8,Jhanjar,Karan Aujla
+146,A. R. Rahman,Bollywood,9.7,Tum Tak,A. R. Rahman
+147,Taylor Swift,Hollywood,9.8,Shake It Off,Taylor Swift
+148,Taylor Swift,Hollywood,9.8,Bad Blood,Taylor Swift
+149,Nick Jonas,Hollywood,9,Jealous,Nick Jonas
+150,Gigi D'Agostino,Hollywood,9.1,In My Mind,Gigi D'Agostino
+151,Fifth Harmony,Hollywood,8.8,Work from Home,Fifth Harmony
+152,P!nk,Hollywood,9.2,Just Give Me a Reason,P!Nk
+153,Demi Lovato,Hollywood,9,Sorry Not Sorry,Demi Lovato
+154,David Guetta,Hollywood,9.2,Titanium,David Guetta
+155,Halsey,Hollywood,9.1,Without Me,Halsey
+156,Zara Larsson,Hollywood,9,Lush Life,Zara Larsson
+157,Charlie Puth,Hollywood,9.2,Attention,Charlie Puth
+158,David Guetta,Hollywood,9.2,When Love Takes Over,David Guetta
+159,Jason Derulo,Hollywood,9,Talk Dirty,Jason Derulo
+160,Jason Derulo,Hollywood,9,Want to Want Me,Jason Derulo
+161,Calvin Harris,Hollywood,9.5,Summer,Calvin Harris
+162,Calvin Harris,Hollywood,9.5,Feel So Close,Calvin Harris
+163,Tones and I,Hollywood,9.3,Dance Monkey,Tones And I
+164,Lizzo,Hollywood,9.2,Truth Hurts,Lizzo
+165,The Chainsmokers,Hollywood,9.4,Closer,The Chainsmokers
+166,The Chainsmokers,Hollywood,9.4,Don't Let Me Down,The Chainsmokers
+167,Marshmello,Hollywood,9.2,Happier,Marshmello
+168,Marshmello,Hollywood,9.2,Alone,Marshmello
+169,Sia,Hollywood,9.5,Chandelier,Sia
+170,Sia,Hollywood,9.5,Cheap Thrills,Sia
+171,Travis Scott,Hollywood,9.3,SICKO MODE,Travis Scott
+172,Travis Scott,Hollywood,9.3,Goosebumps,Travis Scott
+173,Lil Nas X,Hollywood,9.4,Old Town Road,Lil Nas X
+174,Billie Eilish,Hollywood,9.2,Bellyache,Billie Eilish
+175,Halsey,Hollywood,9.1,Graveyard,Halsey
+176,Hozier,Hollywood,9,Take Me to Church,Hozier
+177,Imagine Dragons,Hollywood,9.3,Believer,Imagine Dragons
+178,Imagine Dragons,Hollywood,9.3,Thunder,Imagine Dragons
+179,Panic! At The Disco,Hollywood,9,High Hopes,Panic! At The Disco
+180,Maroon 5,Hollywood,9.5,Sugar,Maroon 5
+181,Nick Jonas,Hollywood,9,Find You,Nick Jonas
+182,Khalid,Hollywood,9.1,Talk,Khalid
+183,Khalid,Hollywood,9.1,Better,Khalid
+184,Bebe Rexha,Hollywood,9,Meant to Be,Bebe Rexha
+185,Tones and I,Hollywood,9.3,Never Seen the Rain,Tones And I
+186,Niall Horan,Hollywood,9,Slow Hands,Niall Horan
+187,Gwen Stefani,Hollywood,9,Hollaback Girl,Gwen Stefani
+188,Katy Perry,Hollywood,9.3,Last Friday Night {T.G.I.F.},Katy Perry
+189,Lil Wayne,Hollywood,9,Lollipop,Lil Wayne
+190,Miley Cyrus,Hollywood,9,Wrecking Ball,Miley Cyrus
+191,Marshmello,Hollywood,9.2,Friends,Marshmello
+192,J Balvin,Hollywood,9.3,Mi Gente,J Balvin
+193,Snoop Dogg,Hollywood,9,Drop It Like It's Hot,Snoop Dogg
+194,Travis Scott,Hollywood,9.3,Butterfly Effect,Travis Scott
+195,Beyoncé,Hollywood,9.5,Single Ladies {Put a Ring on It},Beyoncé
+196,Rihanna,Hollywood,9.3,Diamonds,Rihanna
+197,Ed Sheeran,Hollywood,9.4,Castle on the Hill,Ed Sheeran
+198,Adele,Hollywood,9.8,Someone Like You,Adele
+199,Adele,Hollywood,9.8,Rolling in the Deep,Adele
+200,Adele,Hollywood,9.8,Hello,Adele
+201,Katy Perry,Hollywood,9.2,Firework,Katy Perry
+202,Arijit Singh,Bollywood,9.5,Tum Hi Ho,Arijit Singh
+203,Rihanna,Hollywood,9.3,Only Girl {In The World},Rihanna
+204,A. R. Rahman,Bollywood,9.7,Jai Ho,A. R. Rahman
+205,Bruno Mars,Hollywood,9.5,Uptown Funk,Bruno Mars
+206,Shreya Ghoshal,Bollywood,9.6,Sun Raha Hai Na Tu,Shreya Ghoshal
+207,Khalid,Hollywood,9.1,Location,Khalid
+208,Sonu Nigam,Bollywood,9.4,Kal Ho Naa Ho,Sonu Nigam
+209,Halsey,Hollywood,9.1,Without Me,Halsey
+210,Neha Kakkar,Bollywood,9,Aankh Marey,Neha Kakkar
+211,Sam Smith,Hollywood,9.2,Stay With Me,Sam Smith
+212,Armaan Malik,Bollywood,9.3,Bol Do Na Zara,Armaan Malik
+213,Sia,Hollywood,9.5,Elastic Heart,Sia
+214,Badshah,Bollywood,9.4,Genda Phool,Badshah
+215,Maroon 5,Hollywood,9.5,Animals,Maroon 5
+216,Asha Bhosle,Bollywood,9,Dum Maro Dum,Asha Bhosle
+217,Shawn Mendes,Hollywood,9.4,Stitches,Shawn Mendes
+218,Kumar Sanu,Bollywood,9,Tujhe Dekha To,Kumar Sanu
+219,Selena Gomez,Hollywood,9.2,Come & Get It,Selena Gomez
+220,Mika Singh,Bollywood,9.2,Bas Ek King,Mika Singh
+221,Ariana Grande,Hollywood,9.6,"Thank U, Next",Ariana Grande
+222,Lata Mangeshkar,Bollywood,9.8,Lag Ja Gale,Lata Mangeshkar
+223,Nicki Minaj,Hollywood,9.4,Super Bass,Nicki Minaj
+224,Kartik Aaryan,Bollywood,8.5,Baarish,Kartik Aaryan
+225,Lil Nas X,Hollywood,9.4,Montero {Call Me By Your Name},Lil Nas X
+226,Mohit Chauhan,Bollywood,9.1,Tum Se Hi,Mohit Chauhan
+227,Dua Lipa,Hollywood,9.5,Don't Start Now,Dua Lipa
+228,A.R. Rahman,Bollywood,9.7,Taal Se Taal Mila,A.R. Rahman
+229,Ed Sheeran,Hollywood,9.4,Galway Girl,Ed Sheeran
+230,Sunidhi Chauhan,Bollywood,9,Sheila Ki Jawani,Sunidhi Chauhan
+231,Adele,Hollywood,9.8,Set Fire to the Rain,Adele
+232,Gulzar,Bollywood,8,Dil Dhoondta Hai,Gulzar
+233,Post Malone,Hollywood,9.3,Circles,Post Malone
+234,Kareena Kapoor,Bollywood,8.5,Chura Liya Hai Tumne,Kareena Kapoor
+235,Kesha,Hollywood,9,Tik Tok,Kesha
+236,Pritam,Bollywood,8,Tum Mile,Pritam
+237,Jason Derulo,Hollywood,9,Tiptoe,Jason Derulo
+238,Kumar Sanu,Bollywood,9,Mera Dil Bole Pyaar Pyaar,Kumar Sanu
+239,Gwen Stefani,Hollywood,9,The Sweet Escape,Gwen Stefani
+240,Atif Aslam,Bollywood,9.4,Jeene Laga Hoon,Atif Aslam
+241,The Weeknd,Hollywood,9.5,Blinding Lights,The Weeknd
+242,Badshah,Bollywood,9.4,DJ Wale Babu,Badshah
+243,Travis Scott,Hollywood,9.3,Highest in the Room,Travis Scott
+244,Lata Mangeshkar,Bollywood,9.8,Tujhe Kitna Chahne Lage,Lata Mangeshkar
+245,Bebe Rexha,Hollywood,9,I’m a Mess,Bebe Rexha
+246,Arijit Singh,Bollywood,9.5,Channa Mereya,Arijit Singh
+247,Charlie Puth,Hollywood,9.2,We Don't Talk Anymore,Charlie Puth
+248,Mohammed Rafi,Bollywood,9.8,Chura Liya Hai Tumne,Mohammed Rafi
+249,Bruno Mars,Hollywood,9.5,Just the Way You Are,Bruno Mars
+250,A. R. Rahman,Bollywood,9.7,Dil Se Re,A. R. Rahman
+251,Hozier,Hollywood,9,Almost {Sweet Music},Hozier
+252,Kumar Sanu,Bollywood,9,Jab Koi Baat Bigad Jaaye,Kumar Sanu
+253,Imagine Dragons,Hollywood,9.3,It's Time,Imagine Dragons
+254,Sukriti Kakar,Bollywood,8.5,Dilli Waali Girlfriend,Sukriti Kakar
+255,Marshmello,Hollywood,9.2,Alone,Marshmello
+256,Kareena Kapoor,Bollywood,8.5,Main Toh Aise Hoon,Kareena Kapoor
+257,Nick Jonas,Hollywood,9,Chains,Nick Jonas
+258,Arijit Singh,Bollywood,9.5,Raabta,Arijit Singh
+259,Alicia Keys,Hollywood,9,Fallin',Alicia Keys
+260,Shreya Ghoshal,Bollywood,9.6,Teri Ore,Shreya Ghoshal
+261,Lady Gaga,Hollywood,9.3,Bad Romance,Lady Gaga
+262,Arijit Singh,Bollywood,9.5,Phir Mohabbat,Arijit Singh
+263,Ariana Grande,Hollywood,9.6,7 rings,Ariana Grande
+264,Billie Eilish,Hollywood,9.2,When the Party's Over,Billie Eilish
+265,Demi Lovato,Hollywood,9,Skyscraper,Demi Lovato
+266,Fifth Harmony,Hollywood,8.8,BO$$,Fifth Harmony
+267,Miley Cyrus,Hollywood,9,Party in the U.S.A.,Miley Cyrus
+268,Beyoncé,Hollywood,9.5,Run the World {Girls},Beyoncé
+269,P!nk,Hollywood,9.2,Just Give Me a Reason,P!Nk
+270,Sia,Hollywood,9.5,Big Girls Cry,Sia
+271,Rihanna,Hollywood,9.3,We Found Love,Rihanna
+272,Calvin Harris,Hollywood,9.5,This Is What You Came For,Calvin Harris
+273,Adele,Hollywood,9.8,Someone Like You,Adele
+274,Sonu Nigam,Bollywood,9.4,Suraj Hua Maddham,Sonu Nigam
+275,Shawn Mendes,Hollywood,9.4,Treat You Better,Shawn Mendes
+276,Kumar Sanu,Bollywood,9,Pehla Nasha,Kumar Sanu
+277,Ariana Grande,Hollywood,9.6,Break Free,Ariana Grande
+278,Neha Kakkar,Bollywood,9,Dilbar,Neha Kakkar
+279,Charlie Puth,Hollywood,9.2,One Call Away,Charlie Puth
+280,Tanishk Bagchi,Bollywood,9,Bole Chudiyan,Tanishk Bagchi
+281,Hozier,Hollywood,9,Take Me to Church,Hozier
+282,Arijit Singh,Bollywood,9.5,Khamoshiyan,Arijit Singh
+283,Post Malone,Hollywood,9.3,Wow.,Post Malone
+284,Bebe Rexha,Hollywood,9,Meant to Be,Bebe Rexha
+285,Mohit Chauhan,Bollywood,9.1,Pehli Nazar Mein,Mohit Chauhan
+286,Khalid,Hollywood,9.1,Talk,Khalid
+287,Kumar Sanu,Bollywood,9,Dil Hai Ki Manta Nahin,Kumar Sanu
+288,Miley Cyrus,Hollywood,9,Wrecking Ball,Miley Cyrus
+289,Sia,Hollywood,9.5,Cheap Thrills,Sia
+290,Kartik Aaryan,Bollywood,8.5,Aankh Marey,Kartik Aaryan
+291,Sam Smith,Hollywood,9.2,Too Good at Goodbyes,Sam Smith
+292,Arijit Singh,Bollywood,9.5,Main Hoon Hero Tera,Arijit Singh
+293,Rihanna,Hollywood,9.3,Diamonds,Rihanna
+294,Dua Lipa,Hollywood,9.5,Levitating,Dua Lipa
+295,Benny Dayal,Bollywood,9,Baarish,Benny Dayal
+296,Zayn Malik,Hollywood,9.2,Pillowtalk,Zayn Malik
+297,Gulzar,Bollywood,8,Aankhon Ki Masti,Gulzar
+298,Taylor Swift,Hollywood,9.6,Shake It Off,Taylor Swift
+299,Demi Lovato,Hollywood,9,Heart Attack,Demi Lovato
+300,Neha Kakkar,Bollywood,9,Garmi,Neha Kakkar
+301,Mohammed Rafi,Bollywood,9.8,Chura Liya Hai Tumne,Mohammed Rafi
+302,Bruno Mars,Hollywood,9.5,24K Magic,Bruno Mars
+303,Asha Bhosle,Bollywood,9.6,Dum Maro Dum,Asha Bhosle
+304,Justin Bieber,Hollywood,9.4,Sorry,Justin Bieber
+305,Lata Mangeshkar,Bollywood,9.8,Lag Jaa Gale,Lata Mangeshkar
+306,Sam Smith,Hollywood,9.2,Stay With Me,Sam Smith
+307,Kishore Kumar,Bollywood,9.9,Pyaar Hua Ikraar Hua,Kishore Kumar
+308,Adele,Hollywood,9.8,Hello,Adele
+309,Mukesh,Bollywood,9.7,Kabhi Kabhie Mere Dil Mein,Mukesh
+310,Dua Lipa,Hollywood,9.5,Don't Start Now,Dua Lipa
+311,Geeta Dutt,Bollywood,9,Wada Karo Nahi Chhodoge,Geeta Dutt
+312,Katy Perry,Hollywood,9.3,Firework,Katy Perry
+313,Bappi Lahiri,Bollywood,8.5,Jimmy Jimmy Aaja Aaja,Bappi Lahiri
+314,Nicki Minaj,Hollywood,9,Super Bass,Nicki Minaj
+315,Asha Bhosle,Bollywood,9.6,Mehndi Hai Rachne Wali,Asha Bhosle
+316,Shawn Mendes,Hollywood,9.4,Stitches,Shawn Mendes
+317,Hemant Kumar,Bollywood,9.2,Mera Saaya Saath Hoga,Hemant Kumar
+318,Post Malone,Hollywood,9.5,Circles,Post Malone
+319,Kumar Sanu,Bollywood,9.1,Tujhe Dekha To,Kumar Sanu
+320,Maroon 5,Hollywood,9.2,Girls Like You,Maroon 5
+321,Anu Malik,Bollywood,9,Ghar Se Nikalte Hi,Anu Malik
+322,Lil Nas X,Hollywood,9,Old Town Road,Lil Nas X
+323,Mohammed Rafi,Bollywood,9.8,Kya Hua Tera Wada,Mohammed Rafi
+324,Charlie Puth,Hollywood,9.1,Attention,Charlie Puth
+325,Asha Bhosle,Bollywood,9.4,Chura Liya Hai Tumne Jo,Asha Bhosle
+326,Tones and I,Hollywood,9.3,Dance Monkey,Tones And I
+327,Kishore Kumar,Bollywood,9.9,Humein Tumse Pyaar Kitna,Kishore Kumar
+328,The Weeknd,Hollywood,9.6,Blinding Lights,The Weeknd
+329,Lata Mangeshkar,Bollywood,9.8,Ae Mere Watan Ke Logo,Lata Mangeshkar
+330,Imagine Dragons,Hollywood,9.3,Believer,Imagine Dragons
+331,R D Burman,Bollywood,9,Duniya Mein Logo Ko,R D Burman
+332,Halsey,Hollywood,9.1,Without Me,Halsey
+333,Manna Dey,Bollywood,9.6,Laga Chunari Mein Daag,Manna Dey
+334,Demi Lovato,Hollywood,9,Sorry Not Sorry,Demi Lovato
+335,Kumar Sanu,Bollywood,9.5,Jab Koi Baat Bigad Jaaye,Kumar Sanu
+336,Sia,Hollywood,9.2,Elastic Heart,Sia
+337,Udit Narayan,Bollywood,9.6,Ae Mere Humsafar,Udit Narayan
+338,Niall Horan,Hollywood,9,Slow Hands,Niall Horan
+339,Asha Bhosle,Bollywood,9.7,Piya Tu Ab To Aaja,Asha Bhosle
+340,Beyoncé,Hollywood,9.5,Halo,Beyoncé
+341,Rajesh Roshan,Bollywood,8.5,Koi Mil Gaya,Rajesh Roshan
+342,Maroon 5,Hollywood,9.4,What Lovers Do,Maroon 5
+343,Lata Mangeshkar,Bollywood,9.8,Jai Ho,Lata Mangeshkar
+344,David Guetta,Hollywood,9.3,Titanium,David Guetta
+345,Kishore Kumar,Bollywood,9.9,Aaj Phir Jeene Ki Tamanna Hai,Kishore Kumar
+346,Taylor Swift,Hollywood,9.6,Wildest Dreams,Taylor Swift
+347,Mohammed Rafi,Bollywood,9.8,Dil Ke Jharoke Mein,Mohammed Rafi
+348,Rihanna,Hollywood,9.3,We Found Love,Rihanna
+349,Kumar Sanu,Bollywood,9.5,Mera Dil Bhi Kitna Pagal Hai,Kumar Sanu
+350,Ariana Grande,Hollywood,9.4,No Tears Left to Cry,Ariana Grande
+351,Lata Mangeshkar,Bollywood,9.8,Tum Hi Ho,Lata Mangeshkar
+352,Coldplay,Hollywood,9.5,Fix You,Coldplay
+353,Udit Narayan,Bollywood,9.6,Chura Ke Dil Mera,Udit Narayan
+354,Selena Gomez,Hollywood,9.2,Lose You to Love Me,Selena Gomez
+355,Kishore Kumar,Bollywood,9.9,Mere Sapno Ki Rani,Kishore Kumar
+356,Billie Eilish,Hollywood,9,When the Party's Over,Billie Eilish
+357,Manna Dey,Bollywood,9.6,Mile Sur Mera Tumhara,Manna Dey
+358,Ed Sheeran,Hollywood,9.4,Perfect,Ed Sheeran
+359,Asha Bhosle,Bollywood,9.8,Kati Patang,Asha Bhosle
+360,Imagine Dragons,Hollywood,9.3,Radioactive,Imagine Dragons
+361,Mohammed Rafi,Bollywood,9.8,Tumhare Hawaale Watan Saathiyo,Mohammed Rafi
+362,Dua Lipa,Hollywood,9.5,Physical,Dua Lipa
+363,Mukesh,Bollywood,9.7,Kahin Door Jab Din Dhal Jaaye,Mukesh
+364,The Chainsmokers,Hollywood,9.1,Closer,The Chainsmokers
+365,Geeta Dutt,Bollywood,9,Mera Naam Chin Chin Chu,Geeta Dutt
+366,Katy Perry,Hollywood,9.3,Teenage Dream,Katy Perry
+367,Lata Mangeshkar,Bollywood,9.8,Kahin Se Aayi Hai,Lata Mangeshkar
+368,Beyoncé,Hollywood,9.5,Crazy in Love,Beyoncé
+369,Rajesh Roshan,Bollywood,8.5,Chura Liya Hai Tumne,Rajesh Roshan
+370,Shawn Mendes,Hollywood,9.4,In My Blood,Shawn Mendes
+371,Kumar Sanu,Bollywood,9.5,Dil Ka Aalam,Kumar Sanu
+372,Charlie Puth,Hollywood,9.2,We Don't Talk Anymore,Charlie Puth
+373,Kishore Kumar,Bollywood,9.9,Tum Aa Gaye Ho,Kishore Kumar
+374,Bruno Mars,Hollywood,9.5,Grenade,Bruno Mars
+375,Udit Narayan,Bollywood,9.6,Kahin Door Jab,Udit Narayan
+376,Mika Singh,Bollywood,9.2,Subha Hone Na De,Mika Singh
+377,Katy Perry,Hollywood,9.3,Hot N Cold,Katy Perry
+378,Mohammed Rafi,Bollywood,9.8,Dard-e-Dil,Mohammed Rafi
+379,OneRepublic,Hollywood,9.4,Counting Stars,Onerepublic
+380,Asha Bhosle,Bollywood,9.6,Dheere Dheere Se Meri Zindagi,Asha Bhosle
+381,Hozier,Hollywood,9.2,Take Me to Church,Hozier
+382,Geeta Dutt,Bollywood,9,Aaiye Meherbaan,Geeta Dutt
+383,Post Malone,Hollywood,9,Rockstar,Post Malone
+384,Raj Kapoor,Bollywood,8.5,Hum Tumhare Hain Sanam,Raj Kapoor
+385,Katy Perry,Hollywood,9.3,Last Friday Night,Katy Perry
+386,Asha Bhosle,Bollywood,9.6,Bole Chudiyan,Asha Bhosle
+387,Coldplay,Hollywood,9.1,A Sky Full of Stars,Coldplay
+388,Kumar Sanu,Bollywood,9.5,Tujhe Yaad Na Meri Aayi,Kumar Sanu
+389,Lady Gaga,Hollywood,9.4,Shallow,Lady Gaga
+390,Mohammed Rafi,Bollywood,9.8,Aaja Aaja Main Hoon Pyar Tera,Mohammed Rafi
+391,Taylor Swift,Hollywood,9.6,Shake It Off,Taylor Swift
+392,Manna Dey,Bollywood,9,Aye Mere Watan Ke Logo,Manna Dey
+393,Drake,Hollywood,9,God's Plan,Drake
+394,Kishore Kumar,Bollywood,9.9,Tum Bhi Chalo,Kishore Kumar
+395,Sia,Hollywood,9.1,Chandelier,Sia
+396,Lata Mangeshkar,Bollywood,9.8,Pyar Kiya Hai Pyar Karenge,Lata Mangeshkar
+397,The Weeknd,Hollywood,9.6,Can't Feel My Face,The Weeknd
+398,Asha Bhosle,Bollywood,9.6,O Mere Sona Re,Asha Bhosle
+399,Ed Sheeran,Hollywood,9.4,Castle on the Hill,Ed Sheeran
+400,Udit Narayan,Bollywood,9.7,Dilbar Dilbar,Udit Narayan
+401,Bruno Mars,Hollywood,9.5,That’s What I Like,Bruno Mars
+402,Kishore Kumar,Bollywood,9.9,Ye Sham Mastani,Kishore Kumar
+403,Justin Timberlake,Hollywood,9.4,Can't Stop the Feeling!,Justin Timberlake
+404,Asha Bhosle,Bollywood,9.6,Piya Piya O Piya Piya,Asha Bhosle
+405,Sam Smith,Hollywood,9.2,I'm Not the Only One,Sam Smith
+406,Manna Dey,Bollywood,9,Bole Re Papihara,Manna Dey
+407,Shakira,Hollywood,9.1,Hips Don't Lie,Shakira
+408,Kumar Sanu,Bollywood,9.5,Baazigar O Baazigar,Kumar Sanu
+409,Coldplay,Hollywood,9.3,Every Teardrop Is a Waterfall,Coldplay
+410,Lata Mangeshkar,Bollywood,9.8,Tere Liye,Lata Mangeshkar
+411,Billie Eilish,Hollywood,9.4,Bellyache,Billie Eilish
+412,Geeta Dutt,Bollywood,9,Tere Naina Talash Karun,Geeta Dutt
+413,Rihanna,Hollywood,9.2,Diamonds,Rihanna
+414,Mohammed Rafi,Bollywood,9.8,Kahin Door Jab Din Dhal Jaaye,Mohammed Rafi
+415,Ariana Grande,Hollywood,9.6,Into You,Ariana Grande
+416,Kishore Kumar,Bollywood,9.9,Mere Dushman Mere Bhai,Kishore Kumar
+417,Maroon 5,Hollywood,9.5,Animals,Maroon 5
+418,Udit Narayan,Bollywood,9.6,Main Koi Aisa Geet Gaoon,Udit Narayan
+419,Taylor Swift,Hollywood,9.3,Love Story,Taylor Swift
+420,Asha Bhosle,Bollywood,9.6,Kahin Se Aayi Hai,Asha Bhosle
+421,Halsey,Hollywood,9.1,Bad at Love,Halsey
+422,Lata Mangeshkar,Bollywood,9.8,Aye Mere Watan Ke Logo,Lata Mangeshkar
+423,Bruno Mars,Hollywood,9.4,Treasure,Bruno Mars
+424,Kumar Sanu,Bollywood,9.5,Main Hoon Na,Kumar Sanu
+425,The Weeknd,Hollywood,9.3,Save Your Tears,The Weeknd
+426,Asha Bhosle,Bollywood,9.6,Jab Koi Baat Bigad Jaye,Asha Bhosle
+427,Selena Gomez,Hollywood,9,Come & Get It,Selena Gomez
+428,Kishore Kumar,Bollywood,9.9,Mera Kya Kasur Tha,Kishore Kumar
+429,Ariana Grande,Hollywood,9.6,"Thank U, Next",Ariana Grande
+430,Drake,Hollywood,9.3,In My Feelings,Drake
+431,Udit Narayan,Bollywood,9.6,Kabhi Haan Kabhi Naa,Udit Narayan
+432,Coldplay,Hollywood,9.5,The Scientist,Coldplay
+433,Lata Mangeshkar,Bollywood,9.8,Jiya Jale,Lata Mangeshkar
+434,Billie Eilish,Hollywood,9.1,When the Party's Over,Billie Eilish
+435,Shakira,Hollywood,9.4,Waka Waka,Shakira
+436,Asha Bhosle,Bollywood,9.6,Tera Mera Pyaar,Asha Bhosle
+437,Justin Bieber,Hollywood,9.3,Sorry,Justin Bieber
+438,Mohammed Rafi,Bollywood,9.8,Chura Liya Hai Tumne,Mohammed Rafi
+439,Rihanna,Hollywood,9.6,Only Girl {In The World},Rihanna
+440,Kumar Sanu,Bollywood,9.5,Tera Jadoo Chal Gayaa,Kumar Sanu
+441,Dua Lipa,Hollywood,9.5,New Rules,Dua Lipa
+442,Lata Mangeshkar,Bollywood,9.8,Koi Hota Toh,Lata Mangeshkar
+443,Ed Sheeran,Hollywood,9.4,Galway Girl,Ed Sheeran
+444,Kishore Kumar,Bollywood,9.9,Pyar Deewana Hota Hai,Kishore Kumar
+445,Ariana Grande,Hollywood,9.6,7 Rings,Ariana Grande
+446,Shawn Mendes,Hollywood,9.5,Treat You Better,Shawn Mendes
+447,Udit Narayan,Bollywood,9.6,Kabhi Na Kabhi,Udit Narayan
+448,Coldplay,Hollywood,9.3,In My Place,Coldplay
+449,Kumar Sanu,Bollywood,9.5,Tujhe Yaad Na Meri Aayi,Kumar Sanu
+450,Lady Gaga,Hollywood,9.2,Bad Romance,Lady Gaga
+451,Asha Bhosle,Bollywood,9.6,Tere Mere Beech Mein,Asha Bhosle
+452,Katy Perry,Hollywood,9.5,Roar,Katy Perry
+453,Mohammed Rafi,Bollywood,9.8,Chura Liya Hai Tumne,Mohammed Rafi
+454,Post Malone,Hollywood,9,Circles,Post Malone
+455,Udit Narayan,Bollywood,9.7,Kuch Kuch Hota Hai,Udit Narayan
+456,Rihanna,Hollywood,9.6,Work,Rihanna
+457,Billie Eilish,Hollywood,9.2,Bad Guy,Billie Eilish
+458,Kumar Sanu,Bollywood,9.5,Tujhe Yaad Na Meri Aayi,Kumar Sanu
+459,Shakira,Hollywood,9.4,Try Everything,Shakira
+460,Asha Bhosle,Bollywood,9.6,Tumhare Hawaale Watan Saathiyo,Asha Bhosle
+461,Dua Lipa,Hollywood,9.3,Don't Start Now,Dua Lipa
+462,Mohammed Rafi,Bollywood,9.8,Tera Mera Pyaar,Mohammed Rafi
+463,Bruno Mars,Hollywood,9.4,24K Magic,Bruno Mars
+464,Geeta Dutt,Bollywood,9,Bolo Mere Sang,Geeta Dutt
+465,Hozier,Hollywood,9.3,Movement,Hozier
+466,Asha Bhosle,Bollywood,9.6,Ae Mere Humsafar,Asha Bhosle
+467,Taylor Swift,Hollywood,9.5,Style,Taylor Swift
+468,Manna Dey,Bollywood,9,Zindagi Kaisi Hai Paheli,Manna Dey
+469,Shawn Mendes,Hollywood,9.3,There's Nothing Holdin' Me Back,Shawn Mendes
+470,Rihanna,Hollywood,9.6,Umbrella,Rihanna
+471,Kumar Sanu,Bollywood,9.5,Honthon Pe Bas Tera Naam Hai,Kumar Sanu
+472,Coldplay,Hollywood,9.3,Adventure of a Lifetime,Coldplay
+473,Lata Mangeshkar,Bollywood,9.8,Mere Dard Ko Zuban Mile,Lata Mangeshkar
+474,Halsey,Hollywood,9.2,Without Me,Halsey
+475,Selena Gomez,Hollywood,9.4,Back to You,Selena Gomez
+476,Asha Bhosle,Bollywood,9.6,Kabhi Kabhie Mere Dil Mein,Asha Bhosle
+477,Post Malone,Hollywood,9,Wow.,Post Malone
+478,Udit Narayan,Bollywood,9.7,Dilbaro,Udit Narayan
+479,Billie Eilish,Hollywood,9.3,Everything I Wanted,Billie Eilish
+480,Asha Bhosle,Bollywood,9.6,Jhumka Gira Re,Asha Bhosle
+481,Katy Perry,Hollywood,9.5,Teenage Dream,Katy Perry
+482,Mohammed Rafi,Bollywood,9.8,Madhuban Mein Radhika Naache,Mohammed Rafi
+483,Sia,Hollywood,9.3,Elastic Heart,Sia
+484,Udit Narayan,Bollywood,9.6,Main Tera Dushman,Udit Narayan
+485,Lady Gaga,Hollywood,9.2,Poker Face,Lady Gaga
+486,Shakira,Hollywood,9.4,La La La,Shakira
+487,Asha Bhosle,Bollywood,9.6,Tumhare Hawaale Watan Saathiyo,Asha Bhosle
+488,Bruno Mars,Hollywood,9.5,Just the Way You Are,Bruno Mars
+489,Kumar Sanu,Bollywood,9.5,Mere Dilli Hai,Kumar Sanu
+490,Justin Timberlake,Hollywood,9.3,Mirrors,Justin Timberlake
+491,Lata Mangeshkar,Bollywood,9.8,Mere Sang,Lata Mangeshkar
+492,Sam Smith,Hollywood,9.1,Too Good at Goodbyes,Sam Smith
+493,Ed Sheeran,Hollywood,9.4,Perfect,Ed Sheeran
+494,Geeta Dutt,Bollywood,9,Mera Joota Hai Japani,Geeta Dutt
+495,Katy Perry,Hollywood,9.5,Firework,Katy Perry
+496,Udit Narayan,Bollywood,9.6,Saudagar Sauda Kar,Udit Narayan
+497,Kishore Kumar,Bollywood,9.9,Ek Chatur Naar,Kishore Kumar
+498,Ariana Grande,Hollywood,9.6,Dangerous Woman,Ariana Grande
+499,Billie Eilish,Hollywood,9.3,No Time to Die,Billie Eilish
+500,Manna Dey,Bollywood,9,Aye Mere Watan Ke Logo,Manna Dey
+501,Amitabh Bachchan,Bollywood,9,Mere Angne Mein,Amitabh Bachchan
+502,Adele,Hollywood,9.7,Rolling in the Deep,Adele
+503,Mohammed Rafi,Bollywood,9.8,Chaudhvin Ka Chand,Mohammed Rafi
+504,The Weeknd,Hollywood,9.5,Blinding Lights,The Weeknd
+505,Mukesh,Bollywood,9.2,Kahin Door Jab Din Dhal Jaaye,Mukesh
+506,Shawn Mendes,Hollywood,9.3,Treat You Better,Shawn Mendes
+507,Lata Mangeshkar,Bollywood,9.8,Lag Jaa Gale,Lata Mangeshkar
+508,Dua Lipa,Hollywood,9.4,Don't Start Now,Dua Lipa
+509,Kishore Kumar,Bollywood,9.9,Pal Pal Dil Ke Paas,Kishore Kumar
+510,John Legend,Hollywood,9.2,All of Me,John Legend
+511,Sonu Nigam,Bollywood,9.4,Suraj Hua Maddham,Sonu Nigam
+512,Bruno Mars,Hollywood,9.5,24K Magic,Bruno Mars
+513,Asha Bhosle,Bollywood,9.6,Piya Tu Ab To Aaja,Asha Bhosle
+514,Taylor Swift,Hollywood,9.8,Wildest Dreams,Taylor Swift
+515,Alka Yagnik,Bollywood,9.4,Kuch Kuch Hota Hai,Alka Yagnik
+516,Ariana Grande,Hollywood,9.6,7 Rings,Ariana Grande
+517,Mohammed Rafi,Bollywood,9.8,Yeh Reshmi Zulfein,Mohammed Rafi
+518,Halsey,Hollywood,9.3,Graveyard,Halsey
+519,Shreya Ghoshal,Bollywood,9.6,Saans,Shreya Ghoshal
+520,Billie Eilish,Hollywood,9.3,Lovely,Billie Eilish
+521,Kumar Sanu,Bollywood,9.5,Tujhe Dekha To,Kumar Sanu
+522,Selena Gomez,Hollywood,9.4,Lose You to Love Me,Selena Gomez
+523,Geeta Dutt,Bollywood,9,Babuji Dheere Chalna,Geeta Dutt
+524,Katy Perry,Hollywood,9.5,Last Friday Night,Katy Perry
+525,Arijit Singh,Bollywood,9.5,Phir Le Aya Dil,Arijit Singh
+526,Lady Gaga,Hollywood,9.2,Shallow,Lady Gaga
+527,Mukesh,Bollywood,9.2,Jeena Yahan Marna Yahan,Mukesh
+528,Ed Sheeran,Hollywood,9.4,Castle on the Hill,Ed Sheeran
+529,Shreya Ghoshal,Bollywood,9.6,Teri Meri,Shreya Ghoshal
+530,The Chainsmokers,Hollywood,9.3,Closer,The Chainsmokers
+531,Kishore Kumar,Bollywood,9.9,Yeh Shaam Mastani,Kishore Kumar
+532,Justin Bieber,Hollywood,9.6,Sorry,Justin Bieber
+533,Sonu Nigam,Bollywood,9.4,Main Agar Kahoon,Sonu Nigam
+534,Rihanna,Hollywood,9.6,Where Have You Been,Rihanna
+535,Alka Yagnik,Bollywood,9.4,Dil Ne Yeh Kaha Hai,Alka Yagnik
+536,Post Malone,Hollywood,9,Circles,Post Malone
+537,Lata Mangeshkar,Bollywood,9.8,Tujhse Naraz Nahin Zindagi,Lata Mangeshkar
+538,Bruno Mars,Hollywood,9.5,Uptown Funk,Bruno Mars
+539,Arijit Singh,Bollywood,9.5,Raabta,Arijit Singh
+540,Shawn Mendes,Hollywood,9.3,If I Can't Have You,Shawn Mendes
+541,Geeta Dutt,Bollywood,9,Jaane Kya Tune Kahi,Geeta Dutt
+542,Coldplay,Hollywood,9.6,Fix You,Coldplay
+543,Neha Kakkar,Bollywood,9,Mile Ho Tum Humko,Neha Kakkar
+544,Amit Trivedi,Bollywood,9.3,Sham,Amit Trivedi
+545,Sam Smith,Hollywood,9.4,Stay with Me,Sam Smith
+546,Sunidhi Chauhan,Bollywood,9.3,Kamli,Sunidhi Chauhan
+547,Harry Styles,Hollywood,9.5,Watermelon Sugar,Harry Styles
+548,Atif Aslam,Bollywood,9.5,Tera Hone Laga Hoon,Atif Aslam
+549,Adele,Hollywood,9.7,Hello,Adele
+550,Kumar Sanu,Bollywood,9.5,Pehla Nasha,Kumar Sanu
+551,Armaan Malik,Bollywood,9,Main Rahoon Ya Na Rahoon,Armaan Malik
+552,Katy Perry,Hollywood,9.2,Roar,Katy Perry
+553,Shankar Mahadevan,Bollywood,8.9,Breathless,Shankar Mahadevan
+554,The Beatles,Hollywood,9.8,Hey Jude,The Beatles
+555,Sunidhi Chauhan,Bollywood,9.1,Sheila Ki Jawani,Sunidhi Chauhan
+556,Post Malone,Hollywood,9,Rockstar,Post Malone
+557,Neha Bhasin,Bollywood,8.7,Jag Ghoomeya,Neha Bhasin
+558,The Rolling Stones,Hollywood,9.5,Paint It Black,The Rolling Stones
+559,Jubin Nautiyal,Bollywood,9.1,Humnava Mere,Jubin Nautiyal
+560,Imagine Dragons,Hollywood,9.3,Radioactive,Imagine Dragons
+561,Arijit Singh,Bollywood,9.6,Gerua,Arijit Singh
+562,Ariana Grande,Hollywood,9.4,No Tears Left to Cry,Ariana Grande
+563,S. P. Balasubrahmanyam,Bollywood,8.8,Tere Mere Beech Mein,S. P. Balasubrahmanyam
+564,Queen,Hollywood,9.9,Bohemian Rhapsody,Queen
+565,Palak Muchhal,Bollywood,9,Prem Ratan Dhan Payo,Palak Muchhal
+566,Eminem,Hollywood,9.5,Lose Yourself,Eminem
+567,Shilpa Rao,Bollywood,8.9,Bulleya,Shilpa Rao
+568,Lady Gaga,Hollywood,9.3,Poker Face,Lady Gaga
+569,Udit Narayan,Bollywood,9,Pehla Nasha,Udit Narayan
+570,Adele,Hollywood,9.7,Someone Like You,Adele
+571,Badshah,Bollywood,8.9,DJ Waley Babu,Badshah
+572,Maroon 5,Hollywood,9.4,Sugar,Maroon 5
+573,Alka Yagnik,Bollywood,9.3,Dil Laga Liya,Alka Yagnik
+574,Coldplay,Hollywood,9.5,Yellow,Coldplay
+575,Kailash Kher,Bollywood,8.8,Teri Deewani,Kailash Kher
+576,Taylor Swift,Hollywood,9.6,Look What You Made Me Do,Taylor Swift
+577,Shreya Ghoshal,Bollywood,9.4,Jaadu Hai Nasha Hai,Shreya Ghoshal
+578,Kanye West,Hollywood,9,Stronger,Kanye West
+579,Mohit Chauhan,Bollywood,9.2,Tum Se Hi,Mohit Chauhan
+580,Rihanna,Hollywood,9.4,Work,Rihanna
+581,Kishore Kumar,Bollywood,9.7,Mere Sapno Ki Rani,Kishore Kumar
+582,Justin Bieber,Hollywood,9.3,What Do You Mean?,Justin Bieber
+583,Sonu Nigam,Bollywood,9.1,Abhi Mujh Mein Kahin,Sonu Nigam
+584,Ed Sheeran,Hollywood,9.4,Photograph,Ed Sheeran
+585,Shankar-Ehsaan-Loy,Bollywood,8.8,Mitwa,Shankar-Ehsaan-Loy
+586,Sia,Hollywood,9.2,Chandelier,Sia
+587,A. R. Rahman,Bollywood,9.7,Jai Ho,A. R. Rahman
+588,Shawn Mendes,Hollywood,9.3,There's Nothing Holdin' Me Back,Shawn Mendes
+589,Armaan Malik,Bollywood,9,Bol Do Na Zara,Armaan Malik
+590,The Chainsmokers,Hollywood,9.3,Don't Let Me Down,The Chainsmokers
+591,Udit Narayan,Bollywood,9.2,Raja Ko Rani Se Pyar Ho Gaya,Udit Narayan
+592,Zayn Malik,Hollywood,9.1,Pillowtalk,Zayn Malik
+593,Ankit Tiwari,Bollywood,8.9,Galliyan,Ankit Tiwari
+594,Alicia Keys,Hollywood,9,Girl on Fire,Alicia Keys
+595,Lata Mangeshkar,Bollywood,9.8,Lag Jaa Gale,Lata Mangeshkar
+596,Ellie Goulding,Hollywood,9.1,Love Me Like You Do,Ellie Goulding
+597,Yo Yo Honey Singh,Bollywood,8.8,Dheere Dheere Se,Yo Yo Honey Singh
+598,Whitney Houston,Hollywood,9.6,I Will Always Love You,Whitney Houston
+599,Papon,Bollywood,8.9,Moh Moh Ke Dhaage,Papon
+600,Selena Gomez,Hollywood,9.3,Come & Get It,Selena Gomez
+601,Shankar Mahadevan,Bollywood,9.1,Taare Zameen Par,Shankar Mahadevan
+602,Ariana Grande,Hollywood,9.3,7 Rings,Ariana Grande
+603,Shaan,Bollywood,8.9,Chand Sifarish,Shaan
+604,Beyoncé,Hollywood,9.5,Irreplaceable,Beyoncé
+605,KK,Bollywood,9.2,Yaaron,Kk
+606,Bruno Mars,Hollywood,9.3,Just the Way You Are,Bruno Mars
+607,Mohammed Rafi,Bollywood,9.6,Chaudhvin Ka Chand,Mohammed Rafi
+608,Justin Timberlake,Hollywood,9,Can't Stop the Feeling!,Justin Timberlake
+609,Alka Yagnik,Bollywood,9,Tum Mile,Alka Yagnik
+610,Shawn Mendes,Hollywood,9.2,Stitches,Shawn Mendes
+611,Lata Mangeshkar,Bollywood,9.9,Ajeeb Dastan Hai Yeh,Lata Mangeshkar
+612,Charlie Puth,Hollywood,9.1,Attention,Charlie Puth
+613,Asha Bhosle,Bollywood,9.4,In Aankhon Ki Masti,Asha Bhosle
+614,Billie Eilish,Hollywood,9,Everything I Wanted,Billie Eilish
+615,Jubin Nautiyal,Bollywood,9.2,Lut Gaye,Jubin Nautiyal
+616,One Direction,Hollywood,9.1,What Makes You Beautiful,One Direction
+617,Sonu Nigam,Bollywood,9,Tanhaayein,Sonu Nigam
+618,Dua Lipa,Hollywood,9.4,Levitating,Dua Lipa
+619,Shreya Ghoshal,Bollywood,9.3,Teri Ore,Shreya Ghoshal
+620,The Weeknd,Hollywood,9.6,Blinding Lights,The Weeknd
+621,Atif Aslam,Bollywood,9.1,Jeene Laga Hoon,Atif Aslam
+622,Ed Sheeran,Hollywood,9.4,Castle on the Hill,Ed Sheeran
+623,Neha Kakkar,Bollywood,8.9,O Saki Saki,Neha Kakkar
+624,Selena Gomez,Hollywood,9.3,Wolves,Selena Gomez
+625,Kumar Sanu,Bollywood,9,Tujhe Dekha To,Kumar Sanu
+626,Maroon 5,Hollywood,9.2,Memories,Maroon 5
+627,Ankit Tiwari,Bollywood,8.9,Dil Cheez Tujhe Dedi,Ankit Tiwari
+628,Drake,Hollywood,9.1,Hotline Bling,Drake
+629,Sunidhi Chauhan,Bollywood,9.1,Kamli,Sunidhi Chauhan
+630,Harry Styles,Hollywood,9.3,Adore You,Harry Styles
+631,Vishal-Shekhar,Bollywood,9,Dhoom Again,Vishal-Shekhar
+632,Coldplay,Hollywood,9.4,A Sky Full of Stars,Coldplay
+633,Yo Yo Honey Singh,Bollywood,8.8,Lungi Dance,Yo Yo Honey Singh
+634,Rihanna,Hollywood,9.6,Only Girl {In the World},Rihanna
+635,Kailash Kher,Bollywood,9,Saiyaan,Kailash Kher
+636,Lil Nas X,Hollywood,9.3,Old Town Road,Lil Nas X
+637,Armaan Malik,Bollywood,9.1,Butta Bomma,Armaan Malik
+638,Imagine Dragons,Hollywood,9.4,Demons,Imagine Dragons
+639,Palak Muchhal,Bollywood,9,Chahun Main Ya Naa,Palak Muchhal
+640,Sam Smith,Hollywood,9.2,I'm Not the Only One,Sam Smith
+641,Neha Bhasin,Bollywood,8.8,Swag Se Swagat,Neha Bhasin
+642,The Chainsmokers,Hollywood,9,Closer,The Chainsmokers
+643,Arijit Singh,Bollywood,9.2,Pachtaoge,Arijit Singh
+644,Post Malone,Hollywood,9.3,Circles,Post Malone
+645,Badshah,Bollywood,8.9,DJ Waley Babu,Badshah
+646,Lady Gaga,Hollywood,9.5,Shallow,Lady Gaga
+647,Mika Singh,Bollywood,8.7,Mauja Hi Mauja,Mika Singh
+648,Taylor Swift,Hollywood,9.6,Cardigan,Taylor Swift
+649,Anuradha Paudwal,Bollywood,9,Dil Hai Ke Manta Nahin,Anuradha Paudwal
+650,Camila Cabello,Hollywood,9.2,Havana,Camila Cabello
+651,Rahul Vaidya,Bollywood,8.8,Tera Intezaar,Rahul Vaidya
+652,John Legend,Hollywood,9.4,All of Me,John Legend
+653,Sukhwinder Singh,Bollywood,9,Jai Ho,Sukhwinder Singh
+654,Adele,Hollywood,9.6,Rolling in the Deep,Adele
+655,Shankar-Ehsaan-Loy,Bollywood,9.1,Mitwa,Shankar-Ehsaan-Loy
+656,Katy Perry,Hollywood,9.3,Firework,Katy Perry
+657,Javed Ali,Bollywood,8.9,Kun Faya Kun,Javed Ali
+658,Justin Bieber,Hollywood,9.1,Sorry,Justin Bieber
+659,S. P. Balasubrahmanyam,Bollywood,9.2,Bahut Pyar Karte Hai,S. P. Balasubrahmanyam
+660,Miley Cyrus,Hollywood,9,Wrecking Ball,Miley Cyrus
+661,Nusrat Fateh Ali Khan,Bollywood,9.5,Tere Bin Nai Lagda,Nusrat Fateh Ali Khan
+662,Alicia Keys,Hollywood,9.1,Fallin',Alicia Keys
+663,Lucky Ali,Bollywood,9,O Sanam,Lucky Ali
+664,Britney Spears,Hollywood,9.3,Toxic,Britney Spears
+665,Alka Yagnik,Bollywood,9.1,Agar Tum Saath Ho,Alka Yagnik
+666,Ricky Martin,Hollywood,9,Livin' La Vida Loca,Ricky Martin
+667,Harshdeep Kaur,Bollywood,8.8,Dilbaro,Harshdeep Kaur
+668,Christina Aguilera,Hollywood,9.2,Beautiful,Christina Aguilera
+669,Kishore Kumar,Bollywood,9.8,Pal Pal Dil Ke Paas,Kishore Kumar
+670,Shakira,Hollywood,9.4,Hips Don't Lie,Shakira
+671,Rekha Bhardwaj,Bollywood,8.9,Kabira,Rekha Bhardwaj
+672,The Script,Hollywood,9,The Man Who Can't Be Moved,The Script
+673,Pritam,Bollywood,9.1,Badtameez Dil,Pritam
+674,Madonna,Hollywood,9.3,Like a Prayer,Madonna
+675,Sanjay Leela Bhansali,Bollywood,9,Lahu Munh Lag Gaya,Sanjay Leela Bhansali
+676,Jennifer Lopez,Hollywood,9.2,On the Floor,Jennifer Lopez
+677,Madhushree,Bollywood,8.9,Kabhi Neem Neem,Madhushree
+678,Michael Jackson,Hollywood,9.9,Billie Jean,Michael Jackson
+679,Shilpa Rao,Bollywood,9,Bulleya,Shilpa Rao
+680,Demi Lovato,Hollywood,9.1,Sorry Not Sorry,Demi Lovato
+681,Udit Narayan,Bollywood,9.2,Pehla Nasha,Udit Narayan
+682,Ellie Goulding,Hollywood,9,Burn,Ellie Goulding
+683,Sunidhi Chauhan,Bollywood,9.1,Dhoom Machale,Sunidhi Chauhan
+684,Lenny Kravitz,Hollywood,9.2,Fly Away,Lenny Kravitz
+685,Papon,Bollywood,9,Bulleya,Papon
+686,Taylor Swift,Hollywood,9.7,Delicate,Taylor Swift
+687,Guru Randhawa,Bollywood,8.9,Suit Suit,Guru Randhawa
+688,Nicki Minaj,Hollywood,9,Super Bass,Nicki Minaj
+689,Armaan Malik,Bollywood,9.2,Main Rahoon Ya Na Rahoon,Armaan Malik
+690,Calvin Harris,Hollywood,9.3,Summer,Calvin Harris
+691,Mika Singh,Bollywood,8.7,440 Volt,Mika Singh
+692,A. R. Rahman,Bollywood,9.5,Roobaroo,A. R. Rahman
+693,Rihanna,Hollywood,9.4,Where Have You Been,Rihanna
+694,Atif Aslam,Bollywood,9,Jeena Jeena,Atif Aslam
+695,Ed Sheeran,Hollywood,9.6,Photograph,Ed Sheeran
+696,Lata Mangeshkar,Bollywood,9.9,Lag Ja Gale,Lata Mangeshkar
+697,Shawn Mendes,Hollywood,9.4,Stitches,Shawn Mendes
+698,Mohammed Rafi,Bollywood,9.8,Kya Hua Tera Wada,Mohammed Rafi
+699,Selena Gomez,Hollywood,9.1,Good for You,Selena Gomez
+700,Arijit Singh,Bollywood,9.2,Khairiyat,Arijit Singh
+701,Lady Gaga,Hollywood,9.5,Poker Face,Lady Gaga
+702,Sonu Nigam,Bollywood,9,Kal Ho Naa Ho,Sonu Nigam
+703,The Weeknd,Hollywood,9.6,Blinding Lights,The Weeknd
+704,Shreya Ghoshal,Bollywood,9.4,Deewani Mastani,Shreya Ghoshal
+705,Drake,Hollywood,9.3,Hotline Bling,Drake
+706,Alka Yagnik,Bollywood,9.2,Chura Ke Dil Mera,Alka Yagnik
+707,Charlie Puth,Hollywood,9.4,Attention,Charlie Puth
+708,Armaan Malik,Bollywood,8.9,Bol Do Na Zara,Armaan Malik
+709,Dua Lipa,Hollywood,9.5,Don't Start Now,Dua Lipa
+710,KK,Bollywood,9.1,Tadap Tadap,Kk
+711,Bruno Mars,Hollywood,9.6,Just the Way You Are,Bruno Mars
+712,Sunidhi Chauhan,Bollywood,9,Kamli,Sunidhi Chauhan
+713,Camila Cabello,Hollywood,9.3,Crying in the Club,Camila Cabello
+714,A. R. Rahman,Bollywood,9.4,Chaiyya Chaiyya,A. R. Rahman
+715,Justin Timberlake,Hollywood,9.5,Can't Stop the Feeling!,Justin Timberlake
+716,Neha Kakkar,Bollywood,9,Sunny Sunny,Neha Kakkar
+717,Khalid,Hollywood,9.2,Talk,Khalid
+718,Badshah,Bollywood,8.8,Paagal,Badshah
+719,Billie Eilish,Hollywood,9.6,Bury a Friend,Billie Eilish
+720,Mohit Chauhan,Bollywood,9,Phir Se Udd Chala,Mohit Chauhan
+721,Ariana Grande,Hollywood,9.7,7 Rings,Ariana Grande
+722,Yo Yo Honey Singh,Bollywood,8.9,Angreji Beat,Yo Yo Honey Singh
+723,Zayn Malik,Hollywood,9.1,Pillowtalk,Zayn Malik
+724,Kumar Sanu,Bollywood,9.4,Tujhe Dekha To,Kumar Sanu
+725,Sia,Hollywood,9.3,Cheap Thrills,Sia
+726,Jubin Nautiyal,Bollywood,9,Tum Hi Aana,Jubin Nautiyal
+727,Halsey,Hollywood,9.2,Without Me,Halsey
+728,Shankar Mahadevan,Bollywood,9.3,Breathless,Shankar Mahadevan
+729,Rihanna,Hollywood,9.5,Diamonds,Rihanna
+730,Ankit Tiwari,Bollywood,8.9,Galliyan,Ankit Tiwari
+731,Maroon 5,Hollywood,9.6,Sugar,Maroon 5
+732,Kishore Kumar,Bollywood,9.8,Mere Sapno Ki Rani,Kishore Kumar
+733,Coldplay,Hollywood,9.7,Viva La Vida,Coldplay
+734,Madhushree,Bollywood,8.9,Hum Hain Is Pal Yahan,Madhushree
+735,OneRepublic,Hollywood,9.4,Counting Stars,Onerepublic
+736,Billie Eilish,Pop,9.4,Bad Guy,Billie Eilish
+737,Drake,Hip-Hop,9.6,God's Plan,Drake
+738,Beyoncé,R&B,9.5,Halo,Beyoncé
+739,Coldplay,Rock,9.2,Fix You,Coldplay
+740,Shakira,Pop,9.1,Hips Don't Lie,Shakira
+741,Adele,Pop,9.8,Someone Like You,Adele
+742,Imagine Dragons,Rock,9,Believer,Imagine Dragons
+743,Alan Walker,Electronic,8.9,Faded,Alan Walker
+744,Shawn Mendes,Pop,9.2,Señorita,Shawn Mendes
+745,Arijit Singh,Bollywood,9.4,Channa Mereya,Arijit Singh
+746,The Chainsmokers,Electronic,9.3,Closer,The Chainsmokers
+747,David Guetta,Electronic,9.1,Titanium,David Guetta
+748,Taylor Swift,Pop,9.5,Wildest Dreams,Taylor Swift
+749,Doja Cat,Pop,9.2,Kiss Me More,Doja Cat
+750,Ed Sheeran,Pop,9.8,Perfect,Ed Sheeran
+751,Kendrick Lamar,Hip-Hop,9.3,Alright,Kendrick Lamar
+752,Bruno Mars,Pop,9.6,Just the Way You Are,Bruno Mars
+753,Eminem,Hip-Hop,9.7,Stan,Eminem
+754,A. R. Rahman,Bollywood,9.4,Jai Ho,A. R. Rahman
+755,Zayn Malik,Pop,9,Dusk Till Dawn,Zayn Malik
+756,Shakira,Pop,9.1,Waka Waka,Shakira
+757,Justin Bieber,Pop,9.3,Ghost,Justin Bieber
+758,Ellie Goulding,Pop,9,Burn,Ellie Goulding
+759,Rihanna,R&B,9.6,Stay,Rihanna
+760,Coldplay,Rock,9.4,Paradise,Coldplay
+761,Lata Mangeshkar,Bollywood,9.7,Ae Mere Watan Ke Logon,Lata Mangeshkar
+762,Post Malone,Hip-Hop,9.5,Rockstar,Post Malone
+763,Lady Gaga,Pop,9.5,Poker Face,Lady Gaga
+764,The Weeknd,R&B,9.8,The Hills,The Weeknd
+765,John Legend,R&B,9.6,Ordinary People,John Legend
+766,Alicia Keys,R&B,9.4,No One,Alicia Keys
+767,Jay-Z,Hip-Hop,9.2,Empire State of Mind,Jay-Z
+768,Linkin Park,Rock,9.7,Numb,Linkin Park
+769,Green Day,Rock,9.5,Boulevard of Broken Dreams,Green Day
+770,Katy Perry,Pop,9.3,California Gurls,Katy Perry
+771,Sia,Pop,9.4,Chandelier,Sia
+772,Pitbull,Hip-Hop,9,Timber,Pitbull
+773,DJ Khaled,Hip-Hop,9.1,I'm the One,Dj Khaled
+774,Camila Cabello,Pop,9.6,Never Be the Same,Camila Cabello
+775,Bebe Rexha,Pop,9,Meant to Be,Bebe Rexha
+776,Charlie Puth,Pop,9.5,Attention,Charlie Puth
+777,Chris Brown,R&B,9.2,With You,Chris Brown
+778,Dua Lipa,Pop,9.8,Levitating,Dua Lipa
+779,Sam Smith,Pop,9.7,Stay with Me,Sam Smith
+780,Shreya Ghoshal,Bollywood,9.4,Sunn Raha Hai,Shreya Ghoshal
+781,Pritam,Bollywood,9.2,Ae Dil Hai Mushkil,Pritam
+782,Armaan Malik,Bollywood,9.3,Main Rahoon Ya Na Rahoon,Armaan Malik
+783,Tanishk Bagchi,Bollywood,9,Aankh Marey,Tanishk Bagchi
+784,Neha Kakkar,Bollywood,9.3,Kala Chashma,Neha Kakkar
+785,Badshah,Bollywood,9.4,Genda Phool,Badshah
+786,Mohit Chauhan,Bollywood,9.2,Tum Se Hi,Mohit Chauhan
+787,Kumar Sanu,Bollywood,9.4,Tujhe Dekha To,Kumar Sanu
+789,Adele,Pop,9.9,Rolling in the Deep,Adele
+790,Ed Sheeran,Pop,9.6,Shape of You,Ed Sheeran
+791,The Chainsmokers,Electronic,9.2,Don't Let Me Down,The Chainsmokers
+792,Shawn Mendes,Pop,9.3,Stitches,Shawn Mendes
+793,Miley Cyrus,Pop,9,Wrecking Ball,Miley Cyrus
+794,Katy Perry,Pop,9.1,Roar,Katy Perry
+795,Camila Cabello,Pop,9.4,Señorita,Camila Cabello
+796,Bruno Mars,Pop,9.8,Just the Way You Are,Bruno Mars
+797,The Weeknd,R&B,9.7,Blinding Lights,The Weeknd
+798,Kendrick Lamar,Hip-Hop,9.3,HUMBLE.,Kendrick Lamar
+799,Nicki Minaj,Hip-Hop,9.4,Super Bass,Nicki Minaj
+800,Imagine Dragons,Rock,9.6,Thunder,Imagine Dragons
+801,Ed Sheeran,Pop,9.5,Perfect,Ed Sheeran
+802,Lady Gaga,Pop,9.8,Poker Face,Lady Gaga
+803,Shakira,Pop,9.2,Hips Don't Lie,Shakira
+804,Rihanna,R&B,9.7,We Found Love,Rihanna
+805,Maroon 5,Pop,9.5,Sugar,Maroon 5
+806,Taylor Swift,Pop,9.8,Shake It Off,Taylor Swift
+807,Beyoncé,R&B,9.7,Single Ladies,Beyoncé
+808,Bruno Mars,Pop,9.6,Uptown Funk,Bruno Mars
+809,Lorde,Pop,9.4,Royals,Lorde
+810,Ariana Grande,Pop,9.8,No Tears Left to Cry,Ariana Grande
+811,Drake,Hip-Hop,9.9,Hotline Bling,Drake
+812,Cardi B,Hip-Hop,9.5,I Like It,Cardi B
+813,Post Malone,Hip-Hop,9.6,Sunflower,Post Malone
+814,Shawn Mendes,Pop,9.2,Treat You Better,Shawn Mendes
+815,Selena Gomez,Pop,9.4,Good for You,Selena Gomez
+816,The Weeknd,R&B,9.7,Can't Feel My Face,The Weeknd
+817,Zayn Malik,Pop,9.3,Like I Would,Zayn Malik
+818,Migos,Hip-Hop,9.1,Bad and Boujee,Migos
+819,Lil Nas X,Country,9.8,Old Town Road,Lil Nas X
+820,Kendrick Lamar,Hip-Hop,9.4,"Bitch, Don't Kill My Vibe",Kendrick Lamar
+821,Imagine Dragons,Rock,9.5,Radioactive,Imagine Dragons
+822,Coldplay,Rock,9.6,Yellow,Coldplay
+823,Miley Cyrus,Pop,9.2,Party in the U.S.A.,Miley Cyrus
+824,Rihanna,R&B,9.9,Umbrella,Rihanna
+825,Lady Gaga,Pop,9.4,Bad Romance,Lady Gaga
+826,Shakira,Pop,9.3,"Whenever, Wherever",Shakira
+827,Katy Perry,Pop,9.5,Teenage Dream,Katy Perry
+828,Billie Eilish,Pop,9.7,Everything I Wanted,Billie Eilish
+829,Drake,Hip-Hop,9.8,In My Feelings,Drake
+830,Ed Sheeran,Pop,9.6,Castle on the Hill,Ed Sheeran
+831,Kendrick Lamar,Hip-Hop,9.4,DNA.,Kendrick Lamar
+832,Ariana Grande,Pop,9.7,God Is a Woman,Ariana Grande
+833,The Weeknd,R&B,9.5,Starboy,The Weeknd
+834,Imagine Dragons,Rock,9.8,Demons,Imagine Dragons
+835,Shawn Mendes,Pop,9.3,There's Nothing Holdin' Me Back,Shawn Mendes
+836,Post Malone,Hip-Hop,9.6,Wow.,Post Malone
+837,Coldplay,Rock,9.9,Fix You,Coldplay
+838,Billie Eilish,Pop,9.9,bury a friend,Billie Eilish
+839,Lana Del Rey,Pop,9.5,Summertime Sadness,Lana Del Rey
+840,Adele,Pop,9.8,Someone Like You,Adele
+841,Shakira,Pop,9.6,La La La (Brazil 2014),Shakira
+842,Rihanna,R&B,9.9,Diamonds,Rihanna
+843,Katy Perry,Pop,9.7,Dark Horse,Katy Perry
+844,Lady Gaga,Pop,9.5,Bad Romance,Lady Gaga
+845,Post Malone,Hip-Hop,9.4,Circles,Post Malone
+846,Imagine Dragons,Rock,9.6,It's Time,Imagine Dragons
+847,Selena Gomez,Pop,9.3,Lose You to Love Me,Selena Gomez
+848,Drake,Hip-Hop,9.8,God's Plan,Drake
+849,Beyoncé,R&B,9.9,Drunk in Love,Beyoncé
+850,Bruno Mars,Pop,9.8,Grenade,Bruno Mars
+851,Adele,Pop,9.7,Skyfall,Adele
+852,Shakira,Pop,9.5,She Wolf,Shakira
+853,Coldplay,Rock,9.6,Viva La Vida,Coldplay
+854,Drake,Hip-Hop,9.7,Started from the Bottom,Drake
+855,Taylor Swift,Pop,9.8,Style,Taylor Swift
+856,Kendrick Lamar,Hip-Hop,9.5,King Kunta,Kendrick Lamar
+857,The Chainsmokers,Electronic,9.4,Paris,The Chainsmokers
+858,Maroon 5,Pop,9.5,Memories,Maroon 5
+859,Lady Gaga,Pop,9.6,Just Dance,Lady Gaga
+860,Dua Lipa,Pop,9.8,Don't Start Now,Dua Lipa
+861,Ellie Goulding,Pop,9.4,Lights,Ellie Goulding
+862,Shawn Mendes,Pop,9.5,Mercy,Shawn Mendes
+863,Ed Sheeran,Pop,9.8,Photograph,Ed Sheeran
+864,Miley Cyrus,Pop,9.3,Flowers,Miley Cyrus
+865,Rihanna,R&B,9.7,Only Girl (In The World),Rihanna
+866,Imagine Dragons,Rock,9.4,On Top of the World,Imagine Dragons
+867,Camila Cabello,Pop,9.3,Liar,Camila Cabello
+868,The Weeknd,R&B,9.8,Save Your Tears,The Weeknd
+869,Post Malone,Hip-Hop,9.5,Congratulations,Post Malone
+870,Katy Perry,Pop,9.6,Last Friday Night (T.G.I.F.),Katy Perry
+871,Lorde,Pop,9.4,Team,Lorde
+872,Adele,Pop,9.9,Hello,Adele
+873,Bruno Mars,Pop,9.8,The Lazy Song,Bruno Mars
+874,Shakira,Pop,9.5,Try Everything,Shakira
+875,Drake,Hip-Hop,9.7,Nice For What,Drake
+876,The Chainsmokers,Electronic,9.6,Something Just Like This,The Chainsmokers
+877,Taylor Swift,Pop,9.8,Love Story,Taylor Swift
+878,Dua Lipa,Pop,9.8,New Rules,Dua Lipa
+879,Billie Eilish,Pop,9.6,Ocean Eyes,Billie Eilish
+880,Rihanna,R&B,9.7,Work,Rihanna
+881,Ariana Grande,Pop,9.9,Side to Side,Ariana Grande
+882,Imagine Dragons,Rock,9.6,Believer,Imagine Dragons
+883,Coldplay,Rock,9.4,Adventure of a Lifetime,Coldplay
+884,Camila Cabello,Pop,9.3,My Oh My,Camila Cabello
+885,Ed Sheeran,Pop,9.8,Beautiful People,Ed Sheeran
+886,Shawn Mendes,Pop,9.5,If I Can't Have You,Shawn Mendes
+887,Selena Gomez,Pop,9.4,Back to You,Selena Gomez
+889,Lady Gaga,Pop,9.7,Alejandro,Lady Gaga
+890,Drake,Hip-Hop,9.8,One Dance,Drake
+891,The Weeknd,R&B,9.7,Often,The Weeknd
+892,Beyoncé,R&B,9.9,Irreplaceable,Beyoncé
+893,Billie Eilish,Pop,9.7,You Should See Me in a Crown,Billie Eilish
+894,Ed Sheeran,Pop,9.6,Happier,Ed Sheeran
+895,Coldplay,Rock,9.8,A Sky Full of Stars,Coldplay
+896,Katy Perry,Pop,9.7,E.T.,Katy Perry
+897,Shakira,Pop,9.6,Waka Waka (This Time for Africa),Shakira
+898,Ariana Grande,Pop,9.9,Into You,Ariana Grande
+899,Post Malone,Hip-Hop,9.8,White Iverson,Post Malone
+900,Maroon 5,Pop,9.6,Girls Like You,Maroon 5
+901,The Chainsmokers,Electronic,9.4,Hope,The Chainsmokers
+902,Rihanna,R&B,9.7,Unfaithful,Rihanna
+903,Lady Gaga,Pop,9.8,Million Reasons,Lady Gaga
+904,Imagine Dragons,Rock,9.6,Whatever It Takes,Imagine Dragons
+905,Drake,Hip-Hop,9.8,Nonstop,Drake
+906,Taylor Swift,Pop,9.9,Cardigan,Taylor Swift
+907,Shawn Mendes,Pop,9.4,Wonder,Shawn Mendes
+908,Camila Cabello,Pop,9.3,Don't Go Yet,Camila Cabello
+909,Billie Eilish,Pop,9.8,Happier Than Ever,Billie Eilish
+910,Beyoncé,R&B,9.8,Formation,Beyoncé
+911,Dua Lipa,Pop,9.7,Physical,Dua Lipa
+912,Ariana Grande,Pop,9.9,"Thank U, Next",Ariana Grande
+913,Drake,Hip-Hop,9.8,Take Care,Drake
+914,Post Malone,Hip-Hop,9.7,Better Now,Post Malone
+915,Ed Sheeran,Pop,9.8,Give Me Love,Ed Sheeran
+916,Rihanna,R&B,9.6,Man Down,Rihanna
+917,Coldplay,Rock,9.7,Clocks,Coldplay
+918,The Chainsmokers,Electronic,9.5,Selfie,The Chainsmokers
+919,Billie Eilish,Pop,9.7,My Future,Billie Eilish
+920,Imagine Dragons,Rock,9.6,Thunder,Imagine Dragons
+921,Taylor Swift,Pop,9.9,Willow,Taylor Swift
+922,Shawn Mendes,Pop,9.5,In My Blood,Shawn Mendes
+923,Camila Cabello,Pop,9.3,Crying in the Club,Camila Cabello
+924,Katy Perry,Pop,9.8,Wide Awake,Katy Perry
+925,Lady Gaga,Pop,9.6,Born This Way,Lady Gaga
+926,Beyoncé,R&B,9.7,Crazy in Love,Beyoncé
+927,Selena Gomez,Pop,9.4,The Heart Wants What It Wants,Selena Gomez
+928,Rihanna,R&B,9.7,S&M,Rihanna
+929,Maroon 5,Pop,9.6,Payphone,Maroon 5
+930,Drake,Hip-Hop,9.8,Too Good,Drake
+931,Post Malone,Hip-Hop,9.6,Go Flex,Post Malone
+932,Beyoncé,R&B,9.7,XO,Beyoncé
+933,Ed Sheeran,Pop,9.8,Dive,Ed Sheeran
+934,Rihanna,R&B,9.7,Pon de Replay,Rihanna
+935,Taylor Swift,Pop,9.9,You Belong With Me,Taylor Swift
+936,Ariana Grande,Pop,9.9,Break Free,Ariana Grande
+937,Imagine Dragons,Rock,9.6,Walking the Wire,Imagine Dragons
+938,The Chainsmokers,Electronic,9.5,This Feeling,The Chainsmokers
+939,Lady Gaga,Pop,9.8,The Edge of Glory,Lady Gaga
+940,Billie Eilish,Pop,9.6,No Time to Die,Billie Eilish
+941,Shawn Mendes,Pop,9.5,Lost in Japan,Shawn Mendes
+942,Camila Cabello,Pop,9.4,Consequences,Camila Cabello
+943,Selena Gomez,Pop,9.3,Rare,Selena Gomez
+944,Dua Lipa,Pop,9.7,Be the One,Dua Lipa
+945,Drake,Hip-Hop,9.8,Marvins Room,Drake
+946,Coldplay,Rock,9.7,Magic,Coldplay
+947,Ed Sheeran,Pop,9.8,Don't,Ed Sheeran
+948,Ariana Grande,Pop,9.8,Dangerous Woman,Ariana Grande
+949,Rihanna,R&B,9.9,Needed Me,Rihanna
+950,Bruno Mars,Pop,9.8,24K Magic,Bruno Mars
+951,Beyoncé,R&B,9.9,Partition,Beyoncé
+952,The Weeknd,R&B,9.7,Call Out My Name,The Weeknd
+953,Post Malone,Hip-Hop,9.6,Déjà Vu,Post Malone
+954,Ed Sheeran,Pop,9.9,Thinking Out Loud,Ed Sheeran
+955,Coldplay,Rock,9.6,Hymn for the Weekend,Coldplay
+956,Taylor Swift,Pop,9.9,All Too Well,Taylor Swift
+957,Ariana Grande,Pop,9.8,Focus,Ariana Grande
+958,Drake,Hip-Hop,9.8,Controlla,Drake
+959,Shawn Mendes,Pop,9.4,Hold On,Shawn Mendes
+960,Camila Cabello,Pop,9.3,Shameless,Camila Cabello
+961,Selena Gomez,Pop,9.3,Kill Em With Kindness,Selena Gomez
+962,Imagine Dragons,Rock,9.6,Natural,Imagine Dragons
+963,Dua Lipa,Pop,9.8,Love Again,Dua Lipa
+964,Rihanna,R&B,9.9,Disturbia,Rihanna
+965,Lady Gaga,Pop,9.7,Telephone,Lady Gaga
+966,Billie Eilish,Pop,9.6,Therefore I Am,Billie Eilish
+967,Beyoncé,R&B,9.8,Sandcastles,Beyoncé
+968,Post Malone,Hip-Hop,9.5,I Fall Apart,Post Malone
+969,Bruno Mars,Pop,9.7,Versace on the Floor,Bruno Mars
+970,Taylor Swift,Pop,9.8,You Need to Calm Down,Taylor Swift
+971,Ariana Grande,Pop,9.9,Problem,Ariana Grande
+972,Shawn Mendes,Pop,9.4,Treat You Better,Shawn Mendes
+973,Camila Cabello,Pop,9.5,Never Be the Same,Camila Cabello
+974,Post Malone,Hip-Hop,9.6,Stay,Post Malone
+975,Rihanna,R&B,9.7,FourFiveSeconds,Rihanna
+976,Bruno Mars,Pop,9.8,Treasure,Bruno Mars
+977,Ed Sheeran,Pop,9.9,Bloodstream,Ed Sheeran
+978,Dua Lipa,Pop,9.8,IDGAF,Dua Lipa
+979,Coldplay,Rock,9.6,Orphans,Coldplay
+980,Billie Eilish,Pop,9.7,Everything I Wanted,Billie Eilish
+981,Imagine Dragons,Rock,9.5,I Bet My Life,Imagine Dragons
+982,Beyoncé,R&B,9.8,Love on Top,Beyoncé
+983,The Weeknd,R&B,9.7,I Feel It Coming,The Weeknd
+984,Lady Gaga,Pop,9.6,Perfect Illusion,Lady Gaga
+985,Shawn Mendes,Pop,9.5,Where Were You in the Morning,Shawn Mendes
+986,Taylor Swift,Pop,9.9,Getaway Car,Taylor Swift
+987,Selena Gomez,Pop,9.4,Hands to Myself,Selena Gomez
+988,Post Malone,Hip-Hop,9.7,Sunflower,Post Malone
+989,Camila Cabello,Pop,9.5,Find U Again,Camila Cabello
+990,Imagine Dragons,Hollywood,9.3,It's Time,Imagine Dragons
+991,Sukriti Kakar,Bollywood,8.5,Dilli Waali Girlfriend,Sukriti Kakar
+992,Marshmello,Hollywood,9.2,Alone,Marshmello
+993,Kareena Kapoor,Bollywood,8.5,Main Toh Aise Hoon,Kareena Kapoor
+994,Nick Jonas,Hollywood,9,Chains,Nick Jonas
+995,Arijit Singh,Bollywood,9.5,Raabta,Arijit Singh
+996,Alicia Keys,Hollywood,9,Fallin',Alicia Keys
+997,Shreya Ghoshal,Bollywood,9.6,Teri Ore,Shreya Ghoshal
+998,Lady Gaga,Hollywood,9.3,Bad Romance,Lady Gaga
+999,Arijit Singh,Bollywood,9.5,Phir Mohabbat,Arijit Singh
+1000,Ariana Grande,Hollywood,9.6,7 rings,Ariana Grande
+1001,Billie Eilish,Hollywood,9.2,When the Party's Over,Billie Eilish
+1002,Demi Lovato,Hollywood,9,Skyscraper,Demi Lovato
+1003,Fifth Harmony,Hollywood,8.8,BO$$,Fifth Harmony
+1004,Miley Cyrus,Hollywood,9,Party in the U.S.A.,Miley Cyrus
+1005,Beyoncé,Hollywood,9.5,Run the World {Girls},Beyoncé
+1006,P!nk,Hollywood,9.2,Just Give Me a Reason,P!Nk
+1007,Sia,Hollywood,9.5,Big Girls Cry,Sia
+1008,Rihanna,Hollywood,9.3,We Found Love,Rihanna
+1009,Calvin Harris,Hollywood,9.5,This Is What You Came For,Calvin Harris
+1010,Adele,Hollywood,9.8,Someone Like You,Adele
+1011,Sonu Nigam,Bollywood,9.4,Suraj Hua Maddham,Sonu Nigam
+1012,Shawn Mendes,Hollywood,9.4,Treat You Better,Shawn Mendes
+1013,Kumar Sanu,Bollywood,9,Pehla Nasha,Kumar Sanu
+1014,Ariana Grande,Hollywood,9.6,Break Free,Ariana Grande
+1015,Neha Kakkar,Bollywood,9,Dilbar,Neha Kakkar
+1016,Charlie Puth,Hollywood,9.2,One Call Away,Charlie Puth
+1017,Tanishk Bagchi,Bollywood,9,Bole Chudiyan,Tanishk Bagchi
+1018,Hozier,Hollywood,9,Take Me to Church,Hozier
+1019,Arijit Singh,Bollywood,9.5,Khamoshiyan,Arijit Singh
+1020,Post Malone,Hollywood,9.3,Wow.,Post Malone
+1021,Bebe Rexha,Hollywood,9,Meant to Be,Bebe Rexha
+1022,Mohit Chauhan,Bollywood,9.1,Pehli Nazar Mein,Mohit Chauhan
+1023,Khalid,Hollywood,9.1,Talk,Khalid
+1024,Kumar Sanu,Bollywood,9,Dil Hai Ki Manta Nahin,Kumar Sanu
+1025,Miley Cyrus,Hollywood,9,Wrecking Ball,Miley Cyrus
+1026,Sia,Hollywood,9.5,Cheap Thrills,Sia
+1027,Kartik Aaryan,Bollywood,8.5,Aankh Marey,Kartik Aaryan
+1028,Sam Smith,Hollywood,9.2,Too Good at Goodbyes,Sam Smith
+1029,Arijit Singh,Bollywood,9.5,Main Hoon Hero Tera,Arijit Singh
+1030,Rihanna,Hollywood,9.3,Diamonds,Rihanna
+1031,Dua Lipa,Hollywood,9.5,Levitating,Dua Lipa
+1032,Benny Dayal,Bollywood,9,Baarish,Benny Dayal
+1033,Zayn Malik,Hollywood,9.2,Pillowtalk,Zayn Malik
+1034,Gulzar,Bollywood,8,Aankhon Ki Masti,Gulzar
+1035,Taylor Swift,Hollywood,9.6,Shake It Off,Taylor Swift
+1036,Demi Lovato,Hollywood,9,Heart Attack,Demi Lovato
+1037,Neha Kakkar,Bollywood,9,Garmi,Neha Kakkar
+1039,Norah Jones,Hollywood,9.3,Don't Know Why,Norah Jones
+1040,Nusrat Fateh Ali Khan,Bollywood,9.8,Tere Bin Nai Lagda,Nusrat Fateh Ali Khan
+1041,Shankar-Ehsaan-Loy,Bollywood,9.2,Mitwa,Shankar-Ehsaan-Loy
+1042,Lorde,Hollywood,9.4,Royals,Lorde
+1043,R. Kelly,Hollywood,9.1,Ignition (Remix),R. Kelly
+1044,Amit Trivedi,Bollywood,9.3,Namo Namo,Amit Trivedi
+1045,Anoushka Shankar,Bollywood,9,Traces of You,Anoushka Shankar
+1046,Passenger,Hollywood,9.2,Let Her Go,Passenger
+1047,Pentatonix,Hollywood,9.3,Hallelujah,Pentatonix
+1048,Kailash Kher,Bollywood,9.5,Saiyyan,Kailash Kher
+1049,Enya,Hollywood,9.4,Only Time,Enya
+1050,Zara Larsson,Hollywood,9.3,Symphony,Zara Larsson
+1051,Shreya Ghoshal,Bollywood,9.6,Barso Re,Shreya Ghoshal
+1052,The Weeknd,Hollywood,9.8,Die For You,The Weeknd
+1053,Sonu Nigam,Bollywood,9.5,Kal Ho Naa Ho,Sonu Nigam
+1054,Adele,Hollywood,9.9,Someone Like You,Adele
+1055,A. R. Rahman,Bollywood,9.8,Chaiyya Chaiyya,A. R. Rahman
+1056,Taylor Swift,Hollywood,9.8,All Too Well (10 Minute Version),Taylor Swift
+1057,Arijit Singh,Bollywood,9.7,Tum Hi Ho,Arijit Singh
+1058,Lady Gaga,Hollywood,9.7,Shallow,Lady Gaga
+1059,Atif Aslam,Bollywood,9.6,Jeene Laga Hoon,Atif Aslam
+1060,Post Malone,Hollywood,9.5,Circles,Post Malone
+1061,Shankar Mahadevan,Bollywood,9.4,Breathless,Shankar Mahadevan
+1062,Billie Eilish,Hollywood,9.6,Happier Than Ever,Billie Eilish
+1063,Pritam,Bollywood,9.3,Badtameez Dil,Pritam
+1064,Rihanna,Hollywood,9.8,Umbrella,Rihanna
+1065,Guru Randhawa,Bollywood,9.2,Lahore,Guru Randhawa
+1066,Ed Sheeran,Hollywood,9.8,Perfect,Ed Sheeran
+1067,Kumar Sanu,Bollywood,9.4,Tujhe Dekha To,Kumar Sanu
+1068,The Beatles,Hollywood,9.9,Hey Jude,The Beatles
+1069,Shankar-Ehsaan-Loy,Bollywood,9.3,Kajra Re,Shankar-Ehsaan-Loy
+1070,Charlie Puth,Hollywood,9.5,Attention,Charlie Puth
+1071,Sunidhi Chauhan,Bollywood,9.4,Sheila Ki Jawani,Sunidhi Chauhan
+1072,Imagine Dragons,Hollywood,9.7,Believer,Imagine Dragons
+1073,Mohit Chauhan,Bollywood,9.5,Tum Se Hi,Mohit Chauhan
+1074,Dua Lipa,Hollywood,9.6,Levitating,Dua Lipa
+1075,Yo Yo Honey Singh,Bollywood,9,Brown Rang,Yo Yo Honey Singh
+1076,Maroon 5,Hollywood,9.6,Girls Like You,Maroon 5
+1077,Shreya Ghoshal,Bollywood,9.7,Teri Ore,Shreya Ghoshal
+1078,Justin Bieber,Hollywood,9.5,Sorry,Justin Bieber
+1079,Arijit Singh,Bollywood,9.7,Channa Mereya,Arijit Singh
+1080,The Chainsmokers,Hollywood,9.4,Closer,The Chainsmokers
+1081,Sonu Nigam,Bollywood,9.5,Abhi Mujh Mein Kahin,Sonu Nigam
+1082,Ariana Grande,Hollywood,9.7,7 Rings,Ariana Grande
+1083,A. R. Rahman,Bollywood,9.8,Roobaroo,A. R. Rahman
+1084,Ed Sheeran,Hollywood,9.7,Shape of You,Ed Sheeran
+1085,Neha Kakkar,Bollywood,9.2,Dilbar,Neha Kakkar
+1086,Katy Perry,Hollywood,9.5,Dark Horse,Katy Perry
+1087,Atif Aslam,Bollywood,9.6,Tera Hone Laga Hoon,Atif Aslam
+1088,The Weeknd,Hollywood,9.7,Blinding Lights,The Weeknd
+1089,Pritam,Bollywood,9.4,Agar Tum Saath Ho,Pritam
+1090,Coldplay,Hollywood,9.6,Fix You,Coldplay
+1091,Mohit Chauhan,Bollywood,9.5,Phir Se Udd Chala,Mohit Chauhan
+1092,Rihanna,Hollywood,9.8,Diamonds,Rihanna
+1093,Kumar Sanu,Bollywood,9.4,Pehla Nasha,Kumar Sanu
+1094,Shakira,Hollywood,9.5,Hips Don't Lie,Shakira
+1095,Sunidhi Chauhan,Bollywood,9.3,Kamli,Sunidhi Chauhan
+1096,Billie Eilish,Hollywood,9.6,Bad Guy,Billie Eilish
+1097,Guru Randhawa,Bollywood,9.2,Suit Suit,Guru Randhawa
+1098,Lady Gaga,Hollywood,9.7,Poker Face,Lady Gaga
+1099,Yo Yo Honey Singh,Bollywood,9,Desi Kalakaar,Yo Yo Honey Singh
+1100,Imagine Dragons,Hollywood,9.6,Thunder,Imagine Dragons
+1101,Adele,Hollywood,9.8,Set Fire to the Rain,Adele
+1102,Shreya Ghoshal,Bollywood,9.7,Manwa Laage,Shreya Ghoshal
+1103,Coldplay,Hollywood,9.6,Paradise,Coldplay
+1104,Sonu Nigam,Bollywood,9.5,Suraj Hua Maddham,Sonu Nigam
+1105,The Weeknd,Hollywood,9.7,Save Your Tears,The Weeknd
+1106,Arijit Singh,Bollywood,9.7,Phir Le Aya Dil,Arijit Singh
+1107,Katy Perry,Hollywood,9.5,Firework,Katy Perry
+1108,A. R. Rahman,Bollywood,9.8,Maa Tujhe Salaam,A. R. Rahman
+1109,Shakira,Hollywood,9.5,"Whenever, Wherever",Shakira
+1110,Ed Sheeran,Hollywood,9.7,Photograph,Ed Sheeran
+1111,Neha Kakkar,Bollywood,9.3,Aankh Marey,Neha Kakkar
+1112,Billie Eilish,Hollywood,9.6,Everything I Wanted,Billie Eilish
+1113,Pritam,Bollywood,9.4,Dhoom Machale,Pritam
+1114,Justin Bieber,Hollywood,9.5,What Do You Mean?,Justin Bieber
+1115,Sunidhi Chauhan,Bollywood,9.4,Crazy Kiya Re,Sunidhi Chauhan
+1116,The Chainsmokers,Hollywood,9.4,Don't Let Me Down,The Chainsmokers
+1117,Shankar Mahadevan,Bollywood,9.3,Mitwa,Shankar Mahadevan
+1118,Rihanna,Hollywood,9.8,Work,Rihanna
+1119,Yo Yo Honey Singh,Bollywood,9,Angreji Beat,Yo Yo Honey Singh
+1120,Imagine Dragons,Hollywood,9.6,Demons,Imagine Dragons
+1121,Guru Randhawa,Bollywood,9.2,High Rated Gabru,Guru Randhawa
+1122,Lady Gaga,Hollywood,9.7,Born This Way,Lady Gaga
+1123,Coldplay,Hollywood,9.6,The Scientist,Coldplay
+1124,Shreya Ghoshal,Bollywood,9.7,Sun Raha Hai Na Tu,Shreya Ghoshal
+1125,Ariana Grande,Hollywood,9.7,No Tears Left To Cry,Ariana Grande
+1126,The Weeknd,Hollywood,9.7,The Hills,The Weeknd
+1127,Sonu Nigam,Bollywood,9.5,Kal Ho Naa Ho,Sonu Nigam
+1128,Arijit Singh,Bollywood,9.7,Kabira,Arijit Singh
+1129,Taylor Swift,Hollywood,9.8,You Belong With Me,Taylor Swift
+1130,Maroon 5,Hollywood,9.6,Sugar,Maroon 5
+1131,A. R. Rahman,Bollywood,9.8,Dil Se Re,A. R. Rahman
+1132,Ed Sheeran,Hollywood,9.7,Thinking Out Loud,Ed Sheeran
+1133,Shakira,Hollywood,9.6,La Tortura,Shakira
+1134,Neha Kakkar,Bollywood,9.3,Kala Chashma,Neha Kakkar
+1135,Coldplay,Hollywood,9.6,A Sky Full of Stars,Coldplay
+1136,Sonu Nigam,Bollywood,9.5,Deewana,Sonu Nigam
+1137,Adele,Hollywood,9.8,Rolling in the Deep,Adele
+1138,Imagine Dragons,Hollywood,9.6,Radioactive,Imagine Dragons
+1139,Arijit Singh,Bollywood,9.7,Tera Yaar Hoon Main,Arijit Singh
+1140,The Weeknd,Hollywood,9.7,Call Out My Name,The Weeknd
+1141,Taylor Swift,Hollywood,9.8,Style,Taylor Swift
+1142,Pritam,Bollywood,9.4,Tum Mile,Pritam
+1143,Shreya Ghoshal,Bollywood,9.7,Agar Tum Mil Jao,Shreya Ghoshal
+1144,Billie Eilish,Hollywood,9.6,Ocean Eyes,Billie Eilish
+1145,Coldplay,Hollywood,9.6,Clocks,Coldplay
+1146,Sunidhi Chauhan,Bollywood,9.3,Dance Pe Chance,Sunidhi Chauhan
+1147,Ariana Grande,Hollywood,9.7,Into You,Ariana Grande
+1148,Maroon 5,Hollywood,9.6,Memories,Maroon 5
+1149,Rihanna,Hollywood,9.8,Only Girl (In The World),Rihanna
+1150,Yo Yo Honey Singh,Bollywood,9,Lungi Dance,Yo Yo Honey Singh
+1151,Lady Gaga,Hollywood,9.7,Just Dance,Lady Gaga
+1152,Shankar-Ehsaan-Loy,Bollywood,9.4,Gallan Goodiyan,Shankar-Ehsaan-Loy
+1153,The Chainsmokers,Hollywood,9.4,Paris,The Chainsmokers
+1154,Justin Bieber,Hollywood,9.5,Peaches,Justin Bieber
+1155,Guru Randhawa,Bollywood,9.3,Ban Ja Rani,Guru Randhawa
+1156,A. R. Rahman,Bollywood,9.8,Nadaan Parindey,A. R. Rahman
+1157,Shreya Ghoshal,Bollywood,9.7,Jaadu Hai Nasha Hai,Shreya Ghoshal
+1158,Billie Eilish,Hollywood,9.6,When the Party's Over,Billie Eilish
+1159,Arijit Singh,Bollywood,9.7,Raabta,Arijit Singh
+1160,Coldplay,Hollywood,9.6,Viva La Vida,Coldplay
+1161,Taylor Swift,Hollywood,9.8,Enchanted,Taylor Swift
+1162,Neha Kakkar,Bollywood,9.3,Coca Cola,Neha Kakkar
+1163,Imagine Dragons,Hollywood,9.6,Natural,Imagine Dragons
+1164,Sonu Nigam,Bollywood,9.5,Tumse Milke,Sonu Nigam
+1165,Adele,Hollywood,9.8,Skyfall,Adele
+1166,Maroon 5,Hollywood,9.6,Animals,Maroon 5
+1167,Shakira,Hollywood,9.6,Waka Waka,Shakira
+1168,Arijit Singh,Bollywood,9.7,Main Rang Sharbaton Ka,Arijit Singh
+1169,Coldplay,Hollywood,9.6,Trouble,Coldplay
+1170,Lady Gaga,Hollywood,9.7,Alejandro,Lady Gaga
+1171,Shankar Mahadevan,Bollywood,9.4,Taare Zameen Par,Shankar Mahadevan
+1172,The Weeknd,Hollywood,9.7,In Your Eyes,The Weeknd
+1173,Billie Eilish,Hollywood,9.6,Bellyache,Billie Eilish
+1174,Yo Yo Honey Singh,Bollywood,9,Char Bottle Vodka,Yo Yo Honey Singh
+1175,Ariana Grande,Hollywood,9.7,God Is A Woman,Ariana Grande
+1176,Shreya Ghoshal,Bollywood,9.7,Saans,Shreya Ghoshal
+1177,The Chainsmokers,Hollywood,9.4,Roses,The Chainsmokers
+1178,Ed Sheeran,Hollywood,9.7,Castle on the Hill,Ed Sheeran
+1179,A. R. Rahman,Bollywood,9.8,Jashn-E-Bahara,A. R. Rahman
+1180,Justin Bieber,Hollywood,9.5,Ghost,Justin Bieber
+1181,Pritam,Bollywood,9.4,Subhanallah,Pritam
+1182,Coldplay,Hollywood,9.6,Adventure of a Lifetime,Coldplay
+1183,Rihanna,Hollywood,9.8,Disturbia,Rihanna
+1184,Neha Kakkar,Bollywood,9.3,Garmi,Neha Kakkar
+1185,Arijit Singh,Bollywood,9.7,Sukoon Mila,Arijit Singh
+1186,Taylor Swift,Hollywood,9.8,The Archer,Taylor Swift
+1187,Lady Gaga,Hollywood,9.7,The Edge of Glory,Lady Gaga
+1188,Imagine Dragons,Hollywood,9.6,Whatever It Takes,Imagine Dragons
+1189,Shreya Ghoshal,Bollywood,9.7,Pal,Shreya Ghoshal
+1190,Billie Eilish,Hollywood,9.6,Six Feet Under,Billie Eilish
+1191,Arijit Singh,Bollywood,9.7,Jeene Laga Hoon,Arijit Singh
+1192,Coldplay,Hollywood,9.6,Speed of Sound,Coldplay
+1193,Ed Sheeran,Hollywood,9.7,I See Fire,Ed Sheeran
+1194,Sonu Nigam,Bollywood,9.5,Suraj Hua Maddham,Sonu Nigam
+1195,Shakira,Hollywood,9.7,La La La,Shakira
+1196,The Weeknd,Hollywood,9.8,Blinding Lights,The Weeknd
+1197,Rihanna,Hollywood,9.8,We Found Love,Rihanna
+1198,Billie Eilish,Hollywood,9.7,My Future,Billie Eilish
+1199,Justin Bieber,Hollywood,9.6,Baby,Justin Bieber
+1200,Katy Perry,Hollywood,9.7,Teenage Dream,Katy Perry
+1201,Arijit Singh,Bollywood,9.7,Tum Hi Ho,Arijit Singh
+1202,Neha Kakkar,Bollywood,9.3,Mile Ho Tum,Neha Kakkar
+1203,Coldplay,Hollywood,9.6,Every Teardrop Is a Waterfall,Coldplay
+1204,Lady Gaga,Hollywood,9.8,Bad Romance,Lady Gaga
+1205,Shreya Ghoshal,Bollywood,9.7,Teri Ore,Shreya Ghoshal
+1206,Imagine Dragons,Hollywood,9.7,Believer,Imagine Dragons
+1207,Adele,Hollywood,9.8,Hello,Adele
+1208,Taylor Swift,Hollywood,9.8,Shake It Off,Taylor Swift
+1209,Arijit Singh,Bollywood,9.7,Raabta,Arijit Singh
+1210,Pritam,Bollywood,9.4,Dhoom Machale,Pritam
+1211,Beyoncé,Hollywood,9.8,Halo,Beyoncé
+1212,Kumar Sanu,Bollywood,9.5,Tujhe Dekha To,Kumar Sanu
+1213,Arijit Singh,Bollywood,9.7,Tum Hi Ho,Arijit Singh
+1214,Coldplay,Hollywood,9.6,Yellow,Coldplay
+1215,Shreya Ghoshal,Bollywood,9.7,Agar Tum Saath Ho,Shreya Ghoshal
+1216,The Weeknd,Hollywood,9.8,Save Your Tears,The Weeknd
+1217,Ed Sheeran,Hollywood,9.7,Castle on the Hill,Ed Sheeran
+1218,Adele,Hollywood,9.8,Someone Like You,Adele
+1219,Rihanna,Hollywood,9.8,Diamonds,Rihanna
+1220,Lady Gaga,Hollywood,9.7,Poker Face,Lady Gaga
+1221,Shakira,Hollywood,9.7,Hips Don't Lie,Shakira
+1222,Imagine Dragons,Hollywood,9.7,Thunder,Imagine Dragons
+1223,Billie Eilish,Hollywood,9.7,Bad Guy,Billie Eilish
+1224,Katy Perry,Hollywood,9.7,Roar,Katy Perry
+1225,Arijit Singh,Bollywood,9.7,Raabta,Arijit Singh
+1226,Neha Kakkar,Bollywood,9.3,Garmi,Neha Kakkar
+1227,Maroon 5,Hollywood,9.6,Girls Like You,Maroon 5
+1228,Ariana Grande,Hollywood,9.7,No Tears Left To Cry,Ariana Grande
+1229,Shankar-Ehsaan-Loy,Bollywood,9.4,Mitwa,Shankar-Ehsaan-Loy
+1230,Coldplay,Hollywood,9.6,Fix You,Coldplay
+1231,The Weeknd,Hollywood,9.8,Blinding Lights,The Weeknd
+1232,Kumar Sanu,Bollywood,9.5,Tujhe Dekha To,Kumar Sanu
+1233,BTS,K-Pop,9.8,Dynamite,Bts
+1234,BLACKPINK,K-Pop,9.7,How You Like That,Blackpink
+1235,EXO,K-Pop,9.6,Love Shot,Exo
+1236,Stray Kids,K-Pop,9.4,God's Menu,Stray Kids
+1237,TWICE,K-Pop,9.5,Fancy,Twice
+1238,Seventeen,K-Pop,9.3,Don't Wanna Cry,Seventeen
+1239,Ariana Grande,Pop,9.7,Problem,Ariana Grande
+1240,Dua Lipa,Pop,9.7,Levitating,Dua Lipa
+1241,Shawn Mendes,Pop,9.6,Stitches,Shawn Mendes
+1242,Ed Sheeran,Pop,9.8,Shape of You,Ed Sheeran
+1243,The Chainsmokers,Pop,9.6,Closer,The Chainsmokers
+1244,Camila Cabello,Pop,9.7,Havana,Camila Cabello
+1245,Billie Eilish,Pop,9.7,Bad Guy,Billie Eilish
+1246,Charlie Puth,Pop,9.6,Attention,Charlie Puth
+1247,Selena Gomez,Pop,9.5,Lose You To Love Me,Selena Gomez
+1248,Tones and I,Pop,9.6,Dance Monkey,Tones And I
+1249,Katy Perry,Pop,9.7,Roar,Katy Perry
+1250,The Weeknd,Pop,9.8,Blinding Lights,The Weeknd
+1251,Adele,Pop,9.8,Rolling in the Deep,Adele
+1252,Zayn Malik,Pop,9.4,Pillowtalk,Zayn Malik
+1253,Kendrick Lamar,Hip Hop,9.7,HUMBLE.,Kendrick Lamar
+1254,Drake,Hip Hop,9.8,God's Plan,Drake
+1255,Post Malone,Hip Hop,9.6,Rockstar,Post Malone
+1256,Travis Scott,Hip Hop,9.7,SICKO MODE,Travis Scott
+1257,J. Cole,Hip Hop,9.5,Middle Child,J. Cole
+1258,Megan Thee Stallion,Hip Hop,9.6,Savage,Megan Thee Stallion
+1259,Nicki Minaj,Hip Hop,9.8,Super Bass,Nicki Minaj
+1260,Kanye West,Hip Hop,9.7,Stronger,Kanye West
+1261,Lil Nas X,Hip Hop,9.6,Old Town Road,Lil Nas X
+1262,Olivia Rodrigo,Pop,9.8,drivers license,Olivia Rodrigo
+1263,Harry Styles,Pop,9.7,Watermelon Sugar,Harry Styles
+1264,Lizzo,Pop,9.5,Truth Hurts,Lizzo
+1265,Miley Cyrus,Pop,9.6,Wrecking Ball,Miley Cyrus
+1266,Demi Lovato,Pop,9.4,Sorry Not Sorry,Demi Lovato
+1267,Ariana Grande,Pop,9.7,Into You,Ariana Grande
+1268,Kesha,Pop,9.4,Tik Tok,Kesha
+1269,Sia,Pop,9.5,Chandelier,Sia
+1270,Megan Thee Stallion,Hip Hop,9.7,Hot Girl Summer,Megan Thee Stallion
+1271,Post Malone,Pop,9.6,Circles,Post Malone
+1272,Kendrick Lamar,Hip Hop,9.8,DNA.,Kendrick Lamar
+1273,J. Cole,Hip Hop,9.7,No Role Modelz,J. Cole
+1274,Drake,Hip Hop,9.8,In My Feelings,Drake
+1275,Lil Uzi Vert,Hip Hop,9.5,XO TOUR Llif3,Lil Uzi Vert
+1276,Nicki Minaj,Hip Hop,9.7,Anaconda,Nicki Minaj
+1277,Cardi B,Hip Hop,9.8,Bodak Yellow,Cardi B
+1278,Travis Scott,Hip Hop,9.7,Goosebumps,Travis Scott
+1279,"Tyler, The Creator",Hip Hop,9.6,See You Again,"Tyler, The Creator"
+1280,BTS,K-Pop,9.9,Butter,Bts
+1281,BLACKPINK,K-Pop,9.8,Kill This Love,Blackpink
+1282,EXO,K-Pop,9.7,Love Me Right,Exo
+1283,Seventeen,K-Pop,9.6,Don't Wanna Cry,Seventeen
+1284,TWICE,K-Pop,9.7,What is Love?,Twice
+1285,Stray Kids,K-Pop,9.5,Back Door,Stray Kids
+1286,TXT,K-Pop,9.4,Blue Hour,Txt
+1287,NCT 127,K-Pop,9.6,Cherry Bomb,Nct 127
+1288,Red Velvet,K-Pop,9.5,Psycho,Red Velvet
+1289,Olivia Rodrigo,Pop,9.8,good 4 u,Olivia Rodrigo
+1290,Harry Styles,Pop,9.7,Adore You,Harry Styles
+1291,Dua Lipa,Pop,9.8,Don't Start Now,Dua Lipa
+1292,Shawn Mendes,Pop,9.6,In My Blood,Shawn Mendes
+1293,Ed Sheeran,Pop,9.8,Perfect,Ed Sheeran
+1294,Lizzo,Pop,9.6,Good As Hell,Lizzo
+1295,Sia,Pop,9.7,Elastic Heart,Sia
+1296,Camila Cabello,Pop,9.7,Never Be the Same,Camila Cabello
+1297,Billie Eilish,Pop,9.8,everything i wanted,Billie Eilish
+1298,Selena Gomez,Pop,9.6,Bad Liar,Selena Gomez
+1299,Charlie Puth,Pop,9.5,We Don't Talk Anymore,Charlie Puth
+1300,Ariana Grande,Pop,9.8,Into You,Ariana Grande
+1301,Travis Scott,Hip Hop,9.8,Goosebumps,Travis Scott
+1302,J. Cole,Hip Hop,9.7,Love Yourz,J. Cole
+1303,Kanye West,Hip Hop,9.8,Gold Digger,Kanye West
+1304,Drake,Hip Hop,9.9,Hotline Bling,Drake
+1305,Lil Nas X,Hip Hop,9.6,Montero (Call Me By Your Name),Lil Nas X
+1306,Megan Thee Stallion,Hip Hop,9.7,Savage Remix,Megan Thee Stallion
+1307,Post Malone,Pop,9.8,Wow.,Post Malone
+1308,Kendrick Lamar,Hip Hop,9.8,Swimming Pools (Drank),Kendrick Lamar
+1309,Olivia Rodrigo,Pop,9.9,drivers license,Olivia Rodrigo
+1310,BTS,K-Pop,9.9,Blood Sweat & Tears,Bts
+1311,BLACKPINK,K-Pop,9.8,DDU-DU DDU-DU,Blackpink
+1312,EXO,K-Pop,9.7,Growl,Exo
+1313,Stray Kids,K-Pop,9.7,God's Menu,Stray Kids
+1314,Seventeen,K-Pop,9.6,Don't Wanna Cry,Seventeen
+1315,TWICE,K-Pop,9.7,Cheer Up,Twice
+1316,Red Velvet,K-Pop,9.6,Red Flavor,Red Velvet
+1317,TXT,K-Pop,9.5,Run Away,Txt
+1318,Olivia Rodrigo,Pop,9.9,deja vu,Olivia Rodrigo
+1319,Harry Styles,Pop,9.8,As It Was,Harry Styles
+1320,Shawn Mendes,Pop,9.7,Treat You Better,Shawn Mendes
+1321,Billie Eilish,Pop,9.8,When the Party's Over,Billie Eilish
+1322,Dua Lipa,Pop,9.8,Levitating,Dua Lipa
+1323,Ariana Grande,Pop,9.8,No Tears Left to Cry,Ariana Grande
+1324,Selena Gomez,Pop,9.6,Hands to Myself,Selena Gomez
+1325,Camila Cabello,Pop,9.7,Havana,Camila Cabello
+1326,Lizzo,Pop,9.7,Truth Hurts,Lizzo
+1327,Charlie Puth,Pop,9.6,Attention,Charlie Puth
+1328,Post Malone,Pop,9.7,Circles,Post Malone
+1329,Katy Perry,Pop,9.7,Teenage Dream,Katy Perry
+1330,Ed Sheeran,Pop,9.8,Shape of You,Ed Sheeran
+1331,Shawn Mendes,Pop,9.7,Stitches,Shawn Mendes
+1332,Ariana Grande,Pop,9.8,Into You,Ariana Grande
+1333,Harry Styles,Pop,9.7,Watermelon Sugar,Harry Styles
+1334,Dua Lipa,Pop,9.8,Don't Start Now,Dua Lipa
+1335,Camila Cabello,Pop,9.7,Señorita,Camila Cabello
+1336,Billie Eilish,Pop,9.8,Bad Guy,Billie Eilish
+1337,Selena Gomez,Pop,9.6,Lose You to Love Me,Selena Gomez
+1338,Lizzo,Pop,9.7,Good As Hell,Lizzo
+1339,Post Malone,Pop,9.7,Wow.,Post Malone
+1340,Olivia Rodrigo,Pop,9.9,drivers license,Olivia Rodrigo
+1341,Shreya Ghoshal,Bollywood,9.7,Agar Tum Mil Jao,Shreya Ghoshal
+1342,Arijit Singh,Bollywood,9.7,Tum Hi Ho,Arijit Singh
+1343,Kumar Sanu,Bollywood,9.5,Tujhe Dekha To,Kumar Sanu
+1344,Sonu Nigam,Bollywood,9.6,Kal Ho Naa Ho,Sonu Nigam
+1345,Lata Mangeshkar,Bollywood,9.8,Lag Jaa Gale,Lata Mangeshkar
+1346,Kailasa,Bollywood,9.3,Tere Bina,Kailasa
+1347,Kishore Kumar,Bollywood,9.9,Mere Sapno Ki Rani,Kishore Kumar
+1348,Shankar-Ehsaan-Loy,Bollywood,9.4,Dil Chahta Hai,Shankar-Ehsaan-Loy
+1349,Ankit Tiwari,Bollywood,9.5,Sun Raha Hai,Ankit Tiwari
+1350,Arijit Singh,Bollywood,9.7,Channa Mereya,Arijit Singh
+1351,Neha Kakkar,Bollywood,9.3,Mile Ho Tum,Neha Kakkar
+1352,Sonu Nigam,Bollywood,9.5,Abhi Mujh Mein Kahin,Sonu Nigam
+1353,Kishore Kumar,Bollywood,9.8,Pyaar Humein Kis Mod Pe Le Aaya,Kishore Kumar
+1354,Shreya Ghoshal,Bollywood,9.7,Saans,Shreya Ghoshal
+1355,Pritam,Bollywood,9.4,Agar Tum Saath Ho,Pritam
+1356,Rihanna,Hollywood,9.8,We Found Love,Rihanna
+1357,Post Malone,Pop,9.7,Circles,Post Malone
+1358,Ariana Grande,Pop,9.8,"Thank U, Next",Ariana Grande
+1359,Billie Eilish,Pop,9.8,Happier Than Ever,Billie Eilish
+1360,Shawn Mendes,Pop,9.7,Treat You Better,Shawn Mendes
+1361,Ed Sheeran,Pop,9.8,Castle on the Hill,Ed Sheeran
+1362,Dua Lipa,Pop,9.8,Levitating,Dua Lipa
+1363,Harry Styles,Pop,9.8,Sign of the Times,Harry Styles
+1364,Selena Gomez,Pop,9.7,Come & Get It,Selena Gomez
+1365,Lizzo,Pop,9.7,Truth Hurts,Lizzo
+1366,The Weeknd,Pop,9.9,Blinding Lights,The Weeknd
+1367,Travis Scott,Hip Hop,9.8,SICKO MODE,Travis Scott
+1368,J. Cole,Hip Hop,9.7,Middle Child,J. Cole
+1369,Kanye West,Hip Hop,9.9,Stronger,Kanye West
+1370,Nicki Minaj,Hip Hop,9.8,Super Bass,Nicki Minaj
+1371,Drake,Hip Hop,9.9,God's Plan,Drake
+1372,Lil Nas X,Hip Hop,9.8,Old Town Road,Lil Nas X
+1373,Megan Thee Stallion,Hip Hop,9.7,Savage Remix,Megan Thee Stallion
+1374,Travis Scott,Hip Hop,9.8,Highest in the Room,Travis Scott
+1375,Lil Uzi Vert,Hip Hop,9.6,XO TOUR Llif3,Lil Uzi Vert
+1376,Kendrick Lamar,Hip Hop,9.8,HUMBLE.,Kendrick Lamar
+1377,Travis Scott,Hip Hop,9.8,Goosebumps,Travis Scott
+1378,Cardi B,Hip Hop,9.8,Bodak Yellow,Cardi B
+1379,BTS,K-Pop,9.9,Dynamite,Bts
+1380,BLACKPINK,K-Pop,9.8,How You Like That,Blackpink
+1381,EXO,K-Pop,9.7,Love Shot,Exo
+1382,TWICE,K-Pop,9.7,Fancy,Twice
+1383,Stray Kids,K-Pop,9.6,Back Door,Stray Kids
+1384,Seventeen,K-Pop,9.7,Don't Wanna Cry,Seventeen
+1385,TXT,K-Pop,9.5,Blue Hour,Txt
+1386,Red Velvet,K-Pop,9.6,Psycho,Red Velvet
+1387,Seventeen,K-Pop,9.8,Left & Right,Seventeen
+1388,NCT 127,K-Pop,9.7,Kick It,Nct 127
+1389,EXO,K-Pop,9.8,Obsession,Exo
+1390,BTS,K-Pop,9.9,Butter,Bts
+1391,BLACKPINK,K-Pop,9.9,Lovesick Girls,Blackpink
+1392,TXT,K-Pop,9.6,Magic,Txt
+1393,Red Velvet,K-Pop,9.7,Bad Boy,Red Velvet
+1394,Stray Kids,K-Pop,9.8,Back Door,Stray Kids
+1395,IU,K-Pop,9.7,Blueming,Iu
+1396,GOT7,K-Pop,9.6,Just Right,Got7
+1397,TWICE,K-Pop,9.8,What is Love?,Twice
+1398,Seventeen,K-Pop,9.8,Very Nice,Seventeen
+1399,NCT Dream,K-Pop,9.7,Chewing Gum,Nct Dream
+1400,Monsta X,K-Pop,9.6,Shoot Out,Monsta X
+1401,Ariana Grande,Pop,9.8,Into You,Ariana Grande
+1402,Ed Sheeran,Pop,9.8,Shape of You,Ed Sheeran
+1403,Harry Styles,Pop,9.7,Sign of the Times,Harry Styles
+1404,Shawn Mendes,Pop,9.7,In My Blood,Shawn Mendes
+1405,Camila Cabello,Pop,9.7,Havana,Camila Cabello
+1406,Selena Gomez,Pop,9.6,Lose You To Love Me,Selena Gomez
+1407,Billie Eilish,Pop,9.8,Bury a Friend,Billie Eilish
+1408,Post Malone,Pop,9.7,Circles,Post Malone
+1409,Dua Lipa,Pop,9.8,New Rules,Dua Lipa
+1410,Shawn Mendes,Pop,9.7,There's Nothing Holding Me Back,Shawn Mendes
+1411,Harry Styles,Pop,9.7,Watermelon Sugar,Harry Styles
+1412,Ed Sheeran,Pop,9.8,Castle on the Hill,Ed Sheeran
+1413,Lizzo,Pop,9.7,Juice,Lizzo
+1414,Ariana Grande,Pop,9.8,No Tears Left to Cry,Ariana Grande
+1415,Katy Perry,Pop,9.6,Roar,Katy Perry
+1416,Rihanna,Pop,9.9,Diamonds,Rihanna
+1417,Charlie Puth,Pop,9.7,Attention,Charlie Puth
+1418,Olivia Rodrigo,Pop,9.9,Good 4 U,Olivia Rodrigo
+1419,Sia,Pop,9.8,Chandelier,Sia
+1420,Selena Gomez,Pop,9.6,Bad Liar,Selena Gomez
+1421,Shakira,Pop,9.7,Hips Don't Lie,Shakira
+1422,The Weeknd,Pop,9.9,Blinding Lights,The Weeknd
+1423,Miles Davis,Jazz,9.8,So What,Miles Davis
+1424,John Coltrane,Jazz,9.7,Giant Steps,John Coltrane
+1425,Louis Armstrong,Jazz,9.9,What a Wonderful World,Louis Armstrong
+1426,Billie Holiday,Jazz,9.6,Strange Fruit,Billie Holiday
+1427,Duke Ellington,Jazz,9.8,Take the 'A' Train,Duke Ellington
+1428,Charlie Parker,Jazz,9.7,Ornithology,Charlie Parker
+1429,Ella Fitzgerald,Jazz,9.8,Summertime,Ella Fitzgerald
+1430,Chet Baker,Jazz,9.6,My Funny Valentine,Chet Baker
+1431,Herbie Hancock,Jazz,9.7,Cantaloupe Island,Herbie Hancock
+1432,Wynton Marsalis,Jazz,9.5,Black Codes,Wynton Marsalis
+1433,Stevie Ray Vaughan,Blues,9.8,Pride and Joy,Stevie Ray Vaughan
+1434,B.B. King,Blues,9.9,The Thrill Is Gone,B.B. King
+1435,Muddy Waters,Blues,9.7,Hoochie Coochie Man,Muddy Waters
+1436,Robert Johnson,Blues,9.6,Cross Road Blues,Robert Johnson
+1437,Etta James,Blues,9.8,At Last,Etta James
+1438,Eric Clapton,Blues,9.7,Tears in Heaven,Eric Clapton
+1439,John Lee Hooker,Blues,9.6,Boom Boom,John Lee Hooker
+1440,Muddy Waters,Blues,9.8,Mannish Boy,Muddy Waters
+1441,B.B. King,Blues,9.9,Lucille,B.B. King
+1442,Jimi Hendrix,Rock,9.9,Purple Haze,Jimi Hendrix
+1443,Led Zeppelin,Rock,9.8,Stairway to Heaven,Led Zeppelin
+1444,The Rolling Stones,Rock,9.9,Paint It Black,The Rolling Stones
+1445,The Beatles,Rock,9.9,Hey Jude,The Beatles
+1446,Pink Floyd,Rock,9.8,Comfortably Numb,Pink Floyd
+1447,Queen,Rock,9.9,Bohemian Rhapsody,Queen
+1448,AC/DC,Rock,9.8,Back in Black,Ac/Dc
+1449,The Doors,Rock,9.7,Light My Fire,The Doors
+1450,David Bowie,Rock,9.9,Space Oddity,David Bowie
+1451,The Who,Rock,9.8,Baba O'Riley,The Who
+1452,Nirvana,Rock,9.9,Smells Like Teen Spirit,Nirvana
+1453,Foo Fighters,Rock,9.7,Everlong,Foo Fighters
+1454,U2,Rock,9.8,With or Without You,U2
+1455,The Clash,Punk Rock,9.7,Should I Stay or Should I Go,The Clash
+1456,Green Day,Punk Rock,9.8,Basket Case,Green Day
+1457,Ramones,Punk Rock,9.6,Blitzkrieg Bop,Ramones
+1458,The Sex Pistols,Punk Rock,9.8,Anarchy in the UK,The Sex Pistols
+1459,The Cure,Gothic Rock,9.7,Lovesong,The Cure
+1460,Siouxsie and the Banshees,Gothic Rock,9.6,Spellbound,Siouxsie And The Banshees
+1461,The Smiths,Alternative Rock,9.7,There Is a Light That Never Goes Out,The Smiths
+1462,Radiohead,Alternative Rock,9.8,Creep,Radiohead
+1463,Arcade Fire,Indie Rock,9.6,Reflektor,Arcade Fire
+1464,Vampire Weekend,Indie Rock,9.7,A-Punk,Vampire Weekend
+1465,The Strokes,Indie Rock,9.8,Last Nite,The Strokes
+1466,Tame Impala,Psychedelic Rock,9.7,The Less I Know the Better,Tame Impala
+1467,MGMT,Psychedelic Rock,9.8,Electric Feel,Mgmt
+1468,The Flaming Lips,Psychedelic Rock,9.6,Do You Realize??,The Flaming Lips
+1469,Kings of Leon,Rock,9.7,Sex on Fire,Kings Of Leon
+1470,The Black Keys,Blues Rock,9.7,Lonely Boy,The Black Keys
+1471,Jack White,Blues Rock,9.8,Lazaretto,Jack White
+1472,Led Zeppelin,Classic Rock,9.9,Whole Lotta Love,Led Zeppelin
+1473,The Eagles,Classic Rock,9.8,Hotel California,The Eagles
+1474,Fleetwood Mac,Classic Rock,9.7,Go Your Own Way,Fleetwood Mac
+1475,The Police,New Wave,9.7,Every Breath You Take,The Police
+1476,Blondie,New Wave,9.6,Heart of Glass,Blondie
+1477,Talking Heads,New Wave,9.7,Once in a Lifetime,Talking Heads
+1478,David Bowie,Glam Rock,9.9,Rebel Rebel,David Bowie
+1479,Queen,Glam Rock,9.9,Killer Queen,Queen
+1480,The Velvet Underground,Experimental Rock,9.8,Heroin,The Velvet Underground
+1481,Joy Division,Post-Punk,9.7,Love Will Tear Us Apart,Joy Division
+1482,The Cure,Post-Punk,9.8,Just Like Heaven,The Cure
+1483,Siouxsie and the Banshees,Post-Punk,9.6,Hong Kong Garden,Siouxsie And The Banshees
+1484,The Clash,Punk Rock,9.8,London Calling,The Clash
+1485,The Ramones,Punk Rock,9.7,I Wanna Be Sedated,The Ramones
+1486,Sex Pistols,Punk Rock,9.9,Anarchy in the UK,Sex Pistols
+1487,Green Day,Pop Punk,9.8,American Idiot,Green Day
+1488,Blink-182,Pop Punk,9.7,All the Small Things,Blink-182
+1489,My Chemical Romance,Emo,9.8,Welcome to the Black Parade,My Chemical Romance
+1490,Fall Out Boy,Pop Punk,9.7,"Sugar, We're Goin Down",Fall Out Boy
+1491,Panic! At The Disco,Emo Pop,9.6,I Write Sins Not Tragedies,Panic! At The Disco
+1492,The Killers,Indie Rock,9.8,Mr. Brightside,The Killers
+1493,Arcade Fire,Indie Rock,9.8,Reflektor,Arcade Fire
+1494,Tame Impala,Psychedelic Rock,9.7,The Less I Know the Better,Tame Impala
+1495,MGMT,Indie Rock,9.8,Electric Feel,Mgmt
+1496,The Strokes,Indie Rock,9.7,Last Nite,The Strokes
+1497,Vampire Weekend,Indie Rock,9.6,A-Punk,Vampire Weekend
+1498,Kings of Leon,Southern Rock,9.8,Use Somebody,Kings Of Leon
+1499,The Black Keys,Blues Rock,9.8,Lonely Boy,The Black Keys
+1500,Jack White,Blues Rock,9.7,Lazaretto,Jack White
+1501,Led Zeppelin,Classic Rock,9.9,Stairway to Heaven,Led Zeppelin
+1502,The Rolling Stones,Classic Rock,9.9,Paint It Black,The Rolling Stones
+1503,Queen,Classic Rock,9.9,Bohemian Rhapsody,Queen
+1504,Pink Floyd,Progressive Rock,9.8,Comfortably Numb,Pink Floyd
+1505,The Doors,Psychedelic Rock,9.7,Light My Fire,The Doors
+1506,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1507,The Beatles,Classic Rock,9.9,Hey Jude,The Beatles
+1508,The Clash,Punk Rock,9.8,London Calling,The Clash
+1509,The Sex Pistols,Punk Rock,9.9,Anarchy in the UK,The Sex Pistols
+1510,Ramones,Punk Rock,9.7,Blitzkrieg Bop,Ramones
+1511,Green Day,Pop Punk,9.8,Boulevard of Broken Dreams,Green Day
+1512,Blink-182,Pop Punk,9.7,All the Small Things,Blink-182
+1513,Fall Out Boy,Pop Punk,9.6,"Sugar, We're Goin Down",Fall Out Boy
+1514,Panic! At The Disco,Emo Pop,9.8,I Write Sins Not Tragedies,Panic! At The Disco
+1515,My Chemical Romance,Emo,9.8,Helena,My Chemical Romance
+1516,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1517,Arcade Fire,Indie Rock,9.8,Reflektor,Arcade Fire
+1518,Vampire Weekend,Indie Rock,9.7,A-Punk,Vampire Weekend
+1519,Tame Impala,Psychedelic Rock,9.7,The Less I Know the Better,Tame Impala
+1520,MGMT,Psychedelic Rock,9.8,Electric Feel,Mgmt
+1521,The Strokes,Indie Rock,9.7,Last Nite,The Strokes
+1522,Kings of Leon,Southern Rock,9.8,Use Somebody,Kings Of Leon
+1523,The Black Keys,Blues Rock,9.7,Lonely Boy,The Black Keys
+1524,Jack White,Blues Rock,9.8,Lazaretto,Jack White
+1525,Led Zeppelin,Classic Rock,9.9,Whole Lotta Love,Led Zeppelin
+1526,The Rolling Stones,Classic Rock,9.9,Sympathy for the Devil,The Rolling Stones
+1527,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1528,Pink Floyd,Progressive Rock,9.8,Wish You Were Here,Pink Floyd
+1529,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1530,David Bowie,Glam Rock,9.9,Ziggy Stardust,David Bowie
+1531,The Velvet Underground,Experimental Rock,9.8,Venus in Furs,The Velvet Underground
+1532,Joy Division,Post-Punk,9.8,Transmission,Joy Division
+1533,The Cure,Post-Punk,9.7,Boys Don't Cry,The Cure
+1534,Siouxsie and the Banshees,Post-Punk,9.6,Spellbound,Siouxsie And The Banshees
+1535,The Clash,Punk Rock,9.9,Should I Stay or Should I Go,The Clash
+1536,The Sex Pistols,Punk Rock,9.9,God Save the Queen,The Sex Pistols
+1537,Ramones,Punk Rock,9.7,I Wanna Be Sedated,Ramones
+1538,Green Day,Pop Punk,9.8,Wake Me Up When September Ends,Green Day
+1539,Blink-182,Pop Punk,9.7,All the Small Things,Blink-182
+1540,Fall Out Boy,Pop Punk,9.8,Thnks fr th Mmrs,Fall Out Boy
+1541,Panic! At The Disco,Emo Pop,9.8,I Write Sins Not Tragedies,Panic! At The Disco
+1542,My Chemical Romance,Emo,9.9,Welcome to the Black Parade,My Chemical Romance
+1543,The Killers,Indie Rock,9.9,When You Were Young,The Killers
+1544,Arcade Fire,Indie Rock,9.8,Rebellion (Lies),Arcade Fire
+1545,Vampire Weekend,Indie Rock,9.8,Oxford Comma,Vampire Weekend
+1546,Tame Impala,Psychedelic Rock,9.9,Elephant,Tame Impala
+1547,MGMT,Psychedelic Rock,9.8,Time to Pretend,Mgmt
+1548,The Strokes,Indie Rock,9.7,Reptilia,The Strokes
+1549,Kings of Leon,Southern Rock,9.8,Sex on Fire,Kings Of Leon
+1550,The Black Keys,Blues Rock,9.8,Gold on the Ceiling,The Black Keys
+1551,Jack White,Blues Rock,9.7,Freedom at 21,Jack White
+1552,Led Zeppelin,Classic Rock,9.9,Immigrant Song,Led Zeppelin
+1553,The Rolling Stones,Classic Rock,9.9,Angie,The Rolling Stones
+1554,Queen,Classic Rock,9.9,We Will Rock You,Queen
+1555,Pink Floyd,Progressive Rock,9.9,Wish You Were Here,Pink Floyd
+1556,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1557,David Bowie,Glam Rock,9.9,Heroes,David Bowie
+1558,The Velvet Underground,Experimental Rock,9.8,Sweet Jane,The Velvet Underground
+1559,Joy Division,Post-Punk,9.8,Love Will Tear Us Apart,Joy Division
+1560,The Cure,Post-Punk,9.8,Just Like Heaven,The Cure
+1561,Siouxsie and the Banshees,Post-Punk,9.7,Spellbound,Siouxsie And The Banshees
+1562,The Clash,Punk Rock,9.9,Should I Stay or Should I Go,The Clash
+1563,The Sex Pistols,Punk Rock,9.9,Anarchy in the UK,The Sex Pistols
+1564,Ramones,Punk Rock,9.8,Blitzkrieg Bop,Ramones
+1565,Green Day,Pop Punk,9.8,American Idiot,Green Day
+1566,Blink-182,Pop Punk,9.7,All the Small Things,Blink-182
+1567,Fall Out Boy,Pop Punk,9.8,Thnks fr th Mmrs,Fall Out Boy
+1568,Panic! At The Disco,Emo Pop,9.8,I Write Sins Not Tragedies,Panic! At The Disco
+1569,My Chemical Romance,Emo,9.9,Welcome to the Black Parade,My Chemical Romance
+1570,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1571,Arcade Fire,Indie Rock,9.8,Rebellion (Lies),Arcade Fire
+1572,Vampire Weekend,Indie Rock,9.8,Oxford Comma,Vampire Weekend
+1573,Tame Impala,Psychedelic Rock,9.9,Let It Happen,Tame Impala
+1574,MGMT,Indie Rock,9.8,Time to Pretend,Mgmt
+1575,The Strokes,Indie Rock,9.7,Last Nite,The Strokes
+1576,Kings of Leon,Southern Rock,9.8,Use Somebody,Kings Of Leon
+1577,The Black Keys,Blues Rock,9.8,Gold on the Ceiling,The Black Keys
+1578,Jack White,Blues Rock,9.7,Lazaretto,Jack White
+1579,Led Zeppelin,Classic Rock,9.9,Immigrant Song,Led Zeppelin
+1580,The Rolling Stones,Classic Rock,9.9,Angie,The Rolling Stones
+1581,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1582,Pink Floyd,Progressive Rock,9.9,Time,Pink Floyd
+1583,The Who,Classic Rock,9.8,Pinball Wizard,The Who
+1584,David Bowie,Glam Rock,9.9,Space Oddity,David Bowie
+1585,The Velvet Underground,Experimental Rock,9.8,Venus in Furs,The Velvet Underground
+1586,Joy Division,Post-Punk,9.8,Transmission,Joy Division
+1587,The Cure,Post-Punk,9.8,Lovesong,The Cure
+1588,Siouxsie and the Banshees,Post-Punk,9.7,Hong Kong Garden,Siouxsie And The Banshees
+1589,The Clash,Punk Rock,9.9,London Calling,The Clash
+1590,The Sex Pistols,Punk Rock,9.9,God Save the Queen,The Sex Pistols
+1591,Ramones,Punk Rock,9.8,Blitzkrieg Bop,Ramones
+1592,Green Day,Pop Punk,9.8,Wake Me Up When September Ends,Green Day
+1593,Blink-182,Pop Punk,9.8,All the Small Things,Blink-182
+1594,Fall Out Boy,Pop Punk,9.7,"Sugar, We're Goin Down",Fall Out Boy
+1595,Panic! At The Disco,Emo Pop,9.8,I Write Sins Not Tragedies,Panic! At The Disco
+1596,My Chemical Romance,Emo,9.9,Helena,My Chemical Romance
+1597,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1598,Arcade Fire,Indie Rock,9.8,Reflektor,Arcade Fire
+1599,Vampire Weekend,Indie Rock,9.8,A-Punk,Vampire Weekend
+1600,Tame Impala,Psychedelic Rock,9.9,Let It Happen,Tame Impala
+1601,MGMT,Psychedelic Rock,9.8,Electric Feel,Mgmt
+1602,The Strokes,Indie Rock,9.7,Reptilia,The Strokes
+1603,Kings of Leon,Southern Rock,9.8,Sex on Fire,Kings Of Leon
+1604,The Black Keys,Blues Rock,9.8,Gold on the Ceiling,The Black Keys
+1605,Jack White,Blues Rock,9.7,Freedom at 21,Jack White
+1606,Led Zeppelin,Classic Rock,9.9,Stairway to Heaven,Led Zeppelin
+1607,The Rolling Stones,Classic Rock,9.9,Gimme Shelter,The Rolling Stones
+1608,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1609,Pink Floyd,Progressive Rock,9.9,Comfortably Numb,Pink Floyd
+1610,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1611,David Bowie,Glam Rock,9.9,Ziggy Stardust,David Bowie
+1612,The Velvet Underground,Experimental Rock,9.8,Sweet Jane,The Velvet Underground
+1613,Joy Division,Post-Punk,9.9,She's Lost Control,Joy Division
+1614,The Cure,Post-Punk,9.8,Friday I'm in Love,The Cure
+1615,Siouxsie and the Banshees,Post-Punk,9.7,Hong Kong Garden,Siouxsie And The Banshees
+1616,The Clash,Punk Rock,9.9,London Calling,The Clash
+1617,The Sex Pistols,Punk Rock,9.9,God Save the Queen,The Sex Pistols
+1618,Ramones,Punk Rock,9.8,I Wanna Be Sedated,Ramones
+1619,Green Day,Pop Punk,9.8,Boulevard of Broken Dreams,Green Day
+1620,Blink-182,Pop Punk,9.7,All the Small Things,Blink-182
+1621,Fall Out Boy,Pop Punk,9.8,"Sugar, We're Goin Down",Fall Out Boy
+1622,Panic! At The Disco,Emo Pop,9.8,I Write Sins Not Tragedies,Panic! At The Disco
+1623,My Chemical Romance,Emo,9.9,Welcome to the Black Parade,My Chemical Romance
+1624,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1625,Arcade Fire,Indie Rock,9.8,Rebellion (Lies),Arcade Fire
+1626,Vampire Weekend,Indie Rock,9.8,Oxford Comma,Vampire Weekend
+1627,Tame Impala,Psychedelic Rock,9.9,The Less I Know the Better,Tame Impala
+1628,MGMT,Psychedelic Rock,9.8,Time to Pretend,Mgmt
+1629,The Strokes,Indie Rock,9.7,Reptilia,The Strokes
+1630,Kings of Leon,Southern Rock,9.8,Use Somebody,Kings Of Leon
+1631,The Black Keys,Blues Rock,9.8,Lonely Boy,The Black Keys
+1632,Jack White,Blues Rock,9.7,Lazaretto,Jack White
+1633,Led Zeppelin,Classic Rock,9.9,Whole Lotta Love,Led Zeppelin
+1634,The Rolling Stones,Classic Rock,9.9,Angie,The Rolling Stones
+1635,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1636,Pink Floyd,Progressive Rock,9.9,Wish You Were Here,Pink Floyd
+1637,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1638,David Bowie,Glam Rock,9.9,Space Oddity,David Bowie
+1639,The Velvet Underground,Experimental Rock,9.8,Venus in Furs,The Velvet Underground
+1640,Joy Division,Post-Punk,9.9,Love Will Tear Us Apart,Joy Division
+1641,The Cure,Post-Punk,9.9,Just Like Heaven,The Cure
+1642,Siouxsie and the Banshees,Post-Punk,9.8,Spellbound,Siouxsie And The Banshees
+1643,The Clash,Punk Rock,9.9,Should I Stay or Should I Go,The Clash
+1644,The Sex Pistols,Punk Rock,9.9,Anarchy in the UK,The Sex Pistols
+1645,Ramones,Punk Rock,9.8,Blitzkrieg Bop,Ramones
+1646,Green Day,Pop Punk,9.9,Boulevard of Broken Dreams,Green Day
+1647,Blink-182,Pop Punk,9.8,All the Small Things,Blink-182
+1648,Fall Out Boy,Pop Punk,9.9,"Sugar, We're Goin Down",Fall Out Boy
+1649,Panic! At The Disco,Emo Pop,9.9,I Write Sins Not Tragedies,Panic! At The Disco
+1650,My Chemical Romance,Emo,9.9,Welcome to the Black Parade,My Chemical Romance
+1651,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1652,Arcade Fire,Indie Rock,9.8,Rebellion (Lies),Arcade Fire
+1653,Vampire Weekend,Indie Rock,9.8,Oxford Comma,Vampire Weekend
+1654,Tame Impala,Psychedelic Rock,9.9,The Less I Know the Better,Tame Impala
+1655,MGMT,Psychedelic Rock,9.8,Time to Pretend,Mgmt
+1656,The Strokes,Indie Rock,9.7,Reptilia,The Strokes
+1657,Kings of Leon,Southern Rock,9.8,Sex on Fire,Kings Of Leon
+1658,The Black Keys,Blues Rock,9.8,Gold on the Ceiling,The Black Keys
+1659,Jack White,Blues Rock,9.7,Freedom at 21,Jack White
+1660,Led Zeppelin,Classic Rock,9.9,Immigrant Song,Led Zeppelin
+1661,The Rolling Stones,Classic Rock,9.9,Gimme Shelter,The Rolling Stones
+1662,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1663,Pink Floyd,Progressive Rock,9.9,Comfortably Numb,Pink Floyd
+1664,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1665,David Bowie,Glam Rock,9.9,Rebel Rebel,David Bowie
+1666,The Velvet Underground,Experimental Rock,9.8,Heroin,The Velvet Underground
+1667,Joy Division,Post-Punk,9.9,Transmission,Joy Division
+1668,The Cure,Post-Punk,9.9,Lovesong,The Cure
+1669,Siouxsie and the Banshees,Post-Punk,9.8,Spellbound,Siouxsie And The Banshees
+1670,The Clash,Punk Rock,9.9,Rock the Casbah,The Clash
+1671,The Sex Pistols,Punk Rock,9.9,Pretty Vacant,The Sex Pistols
+1672,Ramones,Punk Rock,9.8,Sheena Is a Punk Rocker,Ramones
+1673,Green Day,Pop Punk,9.9,Basket Case,Green Day
+1674,Blink-182,Pop Punk,9.8,I Miss You,Blink-182
+1675,Fall Out Boy,Pop Punk,9.9,Thnks fr th Mmrs,Fall Out Boy
+1676,Panic! At The Disco,Emo Pop,9.9,Death of a Bachelor,Panic! At The Disco
+1677,My Chemical Romance,Emo,9.9,I'm Not Okay (I Promise),My Chemical Romance
+1678,The Killers,Indie Rock,9.9,When You Were Young,The Killers
+1679,Arcade Fire,Indie Rock,9.9,Neighborhood #1 (Tunnels),Arcade Fire
+1680,Vampire Weekend,Indie Rock,9.9,Horchata,Vampire Weekend
+1681,Tame Impala,Psychedelic Rock,9.9,Eventually,Tame Impala
+1682,MGMT,Psychedelic Rock,9.9,Kids,Mgmt
+1683,The Strokes,Indie Rock,9.9,Last Nite,The Strokes
+1684,Kings of Leon,Southern Rock,9.8,Use Somebody,Kings Of Leon
+1685,The Black Keys,Blues Rock,9.8,Gold on the Ceiling,The Black Keys
+1686,Jack White,Blues Rock,9.7,Lazaretto,Jack White
+1687,Led Zeppelin,Classic Rock,9.9,Stairway to Heaven,Led Zeppelin
+1688,The Rolling Stones,Classic Rock,9.9,Paint It Black,The Rolling Stones
+1689,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1690,Pink Floyd,Progressive Rock,9.9,Time,Pink Floyd
+1691,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1692,David Bowie,Glam Rock,9.9,Rebel Rebel,David Bowie
+1693,The Velvet Underground,Experimental Rock,9.8,Venus in Furs,The Velvet Underground
+1694,Joy Division,Post-Punk,9.9,Love Will Tear Us Apart,Joy Division
+1695,The Cure,Post-Punk,9.9,Lovesong,The Cure
+1696,Siouxsie and the Banshees,Post-Punk,9.8,Hong Kong Garden,Siouxsie And The Banshees
+1697,The Clash,Punk Rock,9.9,Should I Stay or Should I Go,The Clash
+1698,The Sex Pistols,Punk Rock,9.9,Anarchy in the UK,The Sex Pistols
+1699,Ramones,Punk Rock,9.8,Blitzkrieg Bop,Ramones
+1700,Green Day,Pop Punk,9.9,American Idiot,Green Day
+1701,Blink-182,Pop Punk,9.8,All the Small Things,Blink-182
+1702,Fall Out Boy,Pop Punk,9.9,"Sugar, We're Goin Down",Fall Out Boy
+1703,Panic! At The Disco,Emo Pop,9.9,I Write Sins Not Tragedies,Panic! At The Disco
+1704,My Chemical Romance,Emo,9.9,Helena,My Chemical Romance
+1705,The Killers,Indie Rock,9.9,When You Were Young,The Killers
+1706,Arcade Fire,Indie Rock,9.9,Neighborhood #1 (Tunnels),Arcade Fire
+1707,Vampire Weekend,Indie Rock,9.9,Horchata,Vampire Weekend
+1708,Tame Impala,Psychedelic Rock,9.9,Let It Happen,Tame Impala
+1709,MGMT,Psychedelic Rock,9.9,Kids,Mgmt
+1710,The Strokes,Indie Rock,9.9,Last Nite,The Strokes
+1711,Kings of Leon,Southern Rock,9.9,Sex on Fire,Kings Of Leon
+1712,The Black Keys,Blues Rock,9.9,Lonely Boy,The Black Keys
+1713,Jack White,Blues Rock,9.8,Freedom at 21,Jack White
+1714,Led Zeppelin,Classic Rock,9.9,Whole Lotta Love,Led Zeppelin
+1715,The Rolling Stones,Classic Rock,9.9,Angie,The Rolling Stones
+1716,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1717,Pink Floyd,Progressive Rock,9.9,Comfortably Numb,Pink Floyd
+1718,The Who,Classic Rock,9.8,Baba O'Riley,The Who
+1719,David Bowie,Glam Rock,9.9,Space Oddity,David Bowie
+1720,The Velvet Underground,Experimental Rock,9.9,Heroin,The Velvet Underground
+1721,Joy Division,Post-Punk,9.9,Atmosphere,Joy Division
+1722,The Cure,Post-Punk,9.9,Lovesong,The Cure
+1723,Siouxsie and the Banshees,Post-Punk,9.8,Spellbound,Siouxsie And The Banshees
+1724,The Clash,Punk Rock,9.9,Should I Stay or Should I Go,The Clash
+1725,The Sex Pistols,Punk Rock,9.9,Anarchy in the UK,The Sex Pistols
+1726,Ramones,Punk Rock,9.8,Blitzkrieg Bop,Ramones
+1727,Green Day,Pop Punk,9.9,Basket Case,Green Day
+1728,Blink-182,Pop Punk,9.8,All the Small Things,Blink-182
+1729,Fall Out Boy,Pop Punk,9.9,Thnks fr th Mmrs,Fall Out Boy
+1730,Panic! At The Disco,Emo Pop,9.9,I Write Sins Not Tragedies,Panic! At The Disco
+1731,My Chemical Romance,Emo,9.9,I'm Not Okay (I Promise),My Chemical Romance
+1732,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1733,Arcade Fire,Indie Rock,9.9,Rebellion (Lies),Arcade Fire
+1734,Vampire Weekend,Indie Rock,9.9,Oxford Comma,Vampire Weekend
+1735,Tame Impala,Psychedelic Rock,9.9,Eventually,Tame Impala
+1736,MGMT,Psychedelic Rock,9.9,Electric Feel,Mgmt
+1737,The Strokes,Indie Rock,9.9,Last Nite,The Strokes
+1738,Kings of Leon,Southern Rock,9.9,Closer,Kings Of Leon
+1739,The Black Keys,Blues Rock,9.9,Howling for You,The Black Keys
+1740,Jack White,Blues Rock,9.8,Lazaretto,Jack White
+1741,Led Zeppelin,Classic Rock,9.9,Kashmir,Led Zeppelin
+1742,The Rolling Stones,Classic Rock,9.9,Paint It Black,The Rolling Stones
+1743,Queen,Classic Rock,9.9,Somebody to Love,Queen
+1744,Pink Floyd,Progressive Rock,9.9,Another Brick in the Wall,Pink Floyd
+1745,The Who,Classic Rock,9.8,Pinball Wizard,The Who
+1746,David Bowie,Glam Rock,9.9,Life on Mars?,David Bowie
+1747,The Velvet Underground,Experimental Rock,9.9,Pale Blue Eyes,The Velvet Underground
+1748,Joy Division,Post-Punk,9.9,Love Will Tear Us Apart,Joy Division
+1749,The Cure,Post-Punk,9.9,Friday I'm in Love,The Cure
+1750,Siouxsie and the Banshees,Post-Punk,9.8,Peek-a-Boo,Siouxsie And The Banshees
+1751,The Clash,Punk Rock,9.9,London Calling,The Clash
+1752,The Sex Pistols,Punk Rock,9.9,God Save the Queen,The Sex Pistols
+1753,Ramones,Punk Rock,9.8,Sheena Is a Punk Rocker,Ramones
+1754,Green Day,Pop Punk,9.9,Holiday,Green Day
+1755,Blink-182,Pop Punk,9.8,I Miss You,Blink-182
+1756,Fall Out Boy,Pop Punk,9.9,"Dance, Dance",Fall Out Boy
+1757,Panic! At The Disco,Emo Pop,9.9,The Ballad of Mona Lisa,Panic! At The Disco
+1758,My Chemical Romance,Emo,9.9,Famous Last Words,My Chemical Romance
+1759,The Killers,Indie Rock,9.9,Spaceman,The Killers
+1760,Arcade Fire,Indie Rock,9.9,Reflektor,Arcade Fire
+1761,Vampire Weekend,Indie Rock,9.9,Cousins,Vampire Weekend
+1762,Tame Impala,Psychedelic Rock,9.9,Feels Like We Only Go Backwards,Tame Impala
+1763,MGMT,Psychedelic Rock,9.9,Electric Feel,Mgmt
+1764,The Strokes,Indie Rock,9.9,Last Nite,The Strokes
+1765,Kings of Leon,Southern Rock,9.9,Waste a Moment,Kings Of Leon
+1766,The Black Keys,Blues Rock,9.9,Little Black Submarines,The Black Keys
+1767,Jack White,Blues Rock,9.8,Icky Thump,Jack White
+1768,Led Zeppelin,Classic Rock,9.9,Immigrant Song,Led Zeppelin
+1769,The Rolling Stones,Classic Rock,9.9,Sympathy for the Devil,The Rolling Stones
+1770,Queen,Classic Rock,9.9,Bohemian Rhapsody,Queen
+1771,Pink Floyd,Progressive Rock,9.9,Wish You Were Here,Pink Floyd
+1772,The Who,Classic Rock,9.9,Baba O'Riley,The Who
+1773,David Bowie,Glam Rock,9.9,Rebel Rebel,David Bowie
+1774,The Velvet Underground,Experimental Rock,9.9,Sweet Jane,The Velvet Underground
+1775,Joy Division,Post-Punk,9.9,Disorder,Joy Division
+1776,The Cure,Post-Punk,9.9,Friday I'm in Love,The Cure
+1777,Siouxsie and the Banshees,Post-Punk,9.8,Spellbound,Siouxsie And The Banshees
+1778,The Clash,Punk Rock,9.9,Rock the Casbah,The Clash
+1779,The Sex Pistols,Punk Rock,9.9,God Save the Queen,The Sex Pistols
+1780,Ramones,Punk Rock,9.8,I Wanna Be Sedated,Ramones
+1781,Green Day,Pop Punk,9.9,Holiday,Green Day
+1782,Blink-182,Pop Punk,9.9,I Miss You,Blink-182
+1783,Fall Out Boy,Pop Punk,9.9,Thnks fr th Mmrs,Fall Out Boy
+1784,Panic! At The Disco,Emo Pop,9.9,Death of a Bachelor,Panic! At The Disco
+1785,My Chemical Romance,Emo,9.9,I'm Not Okay (I Promise),My Chemical Romance
+1786,The Killers,Indie Rock,9.9,Spaceman,The Killers
+1787,Arcade Fire,Indie Rock,9.9,Reflektor,Arcade Fire
+1788,Vampire Weekend,Indie Rock,9.9,A-Punk,Vampire Weekend
+1789,Tame Impala,Psychedelic Rock,9.9,The Less I Know the Better,Tame Impala
+1790,MGMT,Psychedelic Rock,9.9,Time to Pretend,Mgmt
+1791,The Strokes,Indie Rock,9.9,Last Nite,The Strokes
+1792,Kings of Leon,Southern Rock,9.9,Use Somebody,Kings Of Leon
+1793,The Black Keys,Blues Rock,9.9,Lonely Boy,The Black Keys
+1794,Jack White,Blues Rock,9.8,Freedom at 21,Jack White
+1795,Led Zeppelin,Classic Rock,9.9,Immigrant Song,Led Zeppelin
+1796,The Rolling Stones,Classic Rock,9.9,Sympathy for the Devil,The Rolling Stones
+1797,Queen,Classic Rock,9.9,Bohemian Rhapsody,Queen
+1798,Pink Floyd,Progressive Rock,9.9,Wish You Were Here,Pink Floyd
+1799,The Who,Classic Rock,9.9,Baba O'Riley,The Who
+1800,David Bowie,Glam Rock,9.9,Space Oddity,David Bowie
+1801,The Velvet Underground,Experimental Rock,9.9,Pale Blue Eyes,The Velvet Underground
+1802,Joy Division,Post-Punk,9.9,She's Lost Control,Joy Division
+1803,The Cure,Post-Punk,9.9,Boys Don't Cry,The Cure
+1804,Siouxsie and the Banshees,Post-Punk,9.9,The Killing Jar,Siouxsie And The Banshees
+1805,The Clash,Punk Rock,9.9,London Calling,The Clash
+1806,The Sex Pistols,Punk Rock,9.9,Anarchy in the UK,The Sex Pistols
+1807,Ramones,Punk Rock,9.8,Blitzkrieg Bop,Ramones
+1808,Green Day,Pop Punk,9.9,American Idiot,Green Day
+1809,Blink-182,Pop Punk,9.9,I Miss You,Blink-182
+1810,Fall Out Boy,Pop Punk,9.9,"Sugar, We're Goin Down",Fall Out Boy
+1811,Panic! At The Disco,Emo Pop,9.9,Death of a Bachelor,Panic! At The Disco
+1812,My Chemical Romance,Emo,9.9,The Ghost of You,My Chemical Romance
+1813,The Killers,Indie Rock,9.9,Mr. Brightside,The Killers
+1814,Arcade Fire,Indie Rock,9.9,Reflektor,Arcade Fire
+1815,Vampire Weekend,Indie Rock,9.9,A-Punk,Vampire Weekend
+1816,Tame Impala,Psychedelic Rock,9.9,Feels Like We Only Go Backwards,Tame Impala
+1817,MGMT,Psychedelic Rock,9.9,Kids,Mgmt
+1818,The Strokes,Indie Rock,9.9,Last Nite,The Strokes
+1819,Kings of Leon,Southern Rock,9.9,Sex on Fire,Kings Of Leon
+1820,The Black Keys,Blues Rock,9.9,Gold on the Ceiling,The Black Keys
+1821,Jack White,Blues Rock,9.8,Lazaretto,Jack White
+1822,Led Zeppelin,Classic Rock,9.9,Whole Lotta Love,Led Zeppelin
+1823,The Rolling Stones,Classic Rock,9.9,Gimme Shelter,The Rolling Stones
+1824,Queen,Classic Rock,9.9,We Are the Champions,Queen
+1825,Pink Floyd,Progressive Rock,9.9,Comfortably Numb,Pink Floyd
+1826,The Who,Classic Rock,9.9,Baba O'Riley,The Who
+1827,David Bowie,Glam Rock,9.9,Rebel Rebel,David Bowie
+1828,Arijit Singh,Bollywood,9.9,Tum Hi Ho,Arijit Singh
+1829,Shreya Ghoshal,Bollywood,9.8,Tumi Hi Ho,Shreya Ghoshal
+1830,Sonu Nigam,Bollywood,9.9,Kal Ho Naa Ho,Sonu Nigam
+1831,Lata Mangeshkar,Bollywood,9.9,Lag Jaa Gale,Lata Mangeshkar
+1832,Kishore Kumar,Bollywood,9.9,Pyaar Humein Kis Mod Pe Le Aaya,Kishore Kumar
+1833,Neha Kakkar,Bollywood,9.7,Mile Ho Tum,Neha Kakkar
+1834,Arijit Singh,Bollywood,9.8,Channa Mereya,Arijit Singh
+1835,A.R. Rahman,Bollywood,9.9,Jai Ho,A.R. Rahman
+1836,Alka Yagnik,Bollywood,9.6,Taal Se Taal Mila,Alka Yagnik
+1837,Udit Narayan,Bollywood,9.7,Pehla Nasha,Udit Narayan
+1838,Taylor Swift,Hollywood,9.9,Love Story,Taylor Swift
+1839,Ed Sheeran,Hollywood,9.9,Shape of You,Ed Sheeran
+1840,Ariana Grande,Hollywood,9.9,Into You,Ariana Grande
+1841,Billie Eilish,Hollywood,9.9,Bad Guy,Billie Eilish
+1842,Shawn Mendes,Hollywood,9.9,In My Blood,Shawn Mendes
+1843,Dua Lipa,Hollywood,9.8,New Rules,Dua Lipa
+1844,Rihanna,Hollywood,9.9,Diamonds,Rihanna
+1845,Bruno Mars,Hollywood,9.9,Uptown Funk,Bruno Mars
+1846,Katy Perry,Hollywood,9.9,Roar,Katy Perry
+1847,Drake,Hollywood,9.9,God's Plan,Drake
+1848,Kishore Kumar,Bollywood,9.9,Mere Sapno Ki Rani,Kishore Kumar
+1849,Sonu Nigam,Bollywood,9.9,Abhi Mujh Mein Kahin,Sonu Nigam
+1850,Shreya Ghoshal,Bollywood,9.9,Saans,Shreya Ghoshal
+1851,Neha Kakkar,Bollywood,9.8,Aao Raja,Neha Kakkar
+1852,Alka Yagnik,Bollywood,9.8,Mera Dil Bhi Kitna Pagal Hai,Alka Yagnik
+1853,Arijit Singh,Bollywood,9.9,Raabta,Arijit Singh
+1854,Kumar Sanu,Bollywood,9.8,Tujhe Dekha To,Kumar Sanu
+1855,Lata Mangeshkar,Bollywood,9.9,Agar Tum Mil Jao,Lata Mangeshkar
+1856,Taylor Swift,Hollywood,9.9,Blank Space,Taylor Swift
+1857,Ed Sheeran,Hollywood,9.9,Perfect,Ed Sheeran
+1858,Ariana Grande,Hollywood,9.9,No Tears Left to Cry,Ariana Grande
+1859,Billie Eilish,Hollywood,9.9,Everything I Wanted,Billie Eilish
+1860,Shawn Mendes,Hollywood,9.9,Treat You Better,Shawn Mendes
+1861,Dua Lipa,Hollywood,9.9,Levitating,Dua Lipa
+1862,Rihanna,Hollywood,9.9,We Found Love,Rihanna
+1863,Bruno Mars,Hollywood,9.9,Just the Way You Are,Bruno Mars
+1864,Katy Perry,Hollywood,9.9,Teenage Dream,Katy Perry
+1865,Drake,Hollywood,9.9,Hotline Bling,Drake
+1866,Arijit Singh,Bollywood,9.9,Tum Hi Ho,Arijit Singh
+1867,Shreya Ghoshal,Bollywood,9.9,Agar Tum Mil Jao,Shreya Ghoshal
+1868,Sonu Nigam,Bollywood,9.9,Abhi Mujh Mein Kahin,Sonu Nigam
+1869,Lata Mangeshkar,Bollywood,9.9,Tum Hi Tum,Lata Mangeshkar
+1870,Kumar Sanu,Bollywood,9.8,Dil Hai Ke Manta Nahin,Kumar Sanu
+1871,A.R. Rahman,Bollywood,9.9,Jai Ho,A.R. Rahman
+1872,Neha Kakkar,Bollywood,9.8,Kala Chashma,Neha Kakkar
+1873,Kishore Kumar,Bollywood,9.9,Ek Ladki Bheegi Bhagi Si,Kishore Kumar
+1874,Ed Sheeran,Hollywood,9.9,Shape of You,Ed Sheeran
+1875,Taylor Swift,Hollywood,9.9,Shake It Off,Taylor Swift
+1876,Billie Eilish,Hollywood,9.9,Happier Than Ever,Billie Eilish
+1877,Ariana Grande,Hollywood,9.9,God Is a Woman,Ariana Grande
+1878,Shawn Mendes,Hollywood,9.9,In My Blood,Shawn Mendes
+1879,Dua Lipa,Hollywood,9.9,Don't Start Now,Dua Lipa
+1880,Rihanna,Hollywood,9.9,Diamonds,Rihanna
+1881,Bruno Mars,Hollywood,9.9,Uptown Funk,Bruno Mars
+1882,Katy Perry,Hollywood,9.9,Firework,Katy Perry
+1883,Drake,Hollywood,9.9,Started From the Bottom,Drake
+1884,Arijit Singh,Bollywood,9.9,Channa Mereya,Arijit Singh
+1885,Shreya Ghoshal,Bollywood,9.9,Saans,Shreya Ghoshal
+1886,Sonu Nigam,Bollywood,9.9,Kal Ho Naa Ho,Sonu Nigam
+1887,Lata Mangeshkar,Bollywood,9.9,Pyaar Kiya To Darna Kya,Lata Mangeshkar
+1888,Kumar Sanu,Bollywood,9.8,Tujhe Dekha To,Kumar Sanu
+1889,Neha Kakkar,Bollywood,9.8,Garmi,Neha Kakkar
+1890,A.R. Rahman,Bollywood,9.9,Tere Bina,A.R. Rahman
+1891,Ed Sheeran,Hollywood,9.9,Castle on the Hill,Ed Sheeran
+1892,Taylor Swift,Hollywood,9.9,Lover,Taylor Swift
+1893,Billie Eilish,Hollywood,9.9,Everything I Wanted,Billie Eilish
+1894,Ariana Grande,Hollywood,9.9,No Tears Left to Cry,Ariana Grande
+1895,Shawn Mendes,Hollywood,9.9,Treat You Better,Shawn Mendes
+1896,Dua Lipa,Hollywood,9.9,Levitating,Dua Lipa
+1897,Rihanna,Hollywood,9.9,We Found Love,Rihanna
+1898,Bruno Mars,Hollywood,9.9,24K Magic,Bruno Mars
+1899,Katy Perry,Hollywood,9.9,Teenage Dream,Katy Perry
+1900,Drake,Hollywood,9.9,One Dance,Drake
+1901,Arijit Singh,Bollywood,9.9,Raabta,Arijit Singh
+1902,Shreya Ghoshal,Bollywood,9.9,Tumi Hi Ho,Shreya Ghoshal
+1903,Sonu Nigam,Bollywood,9.9,Suraj Hua Maddham,Sonu Nigam
+1904,Lata Mangeshkar,Bollywood,9.9,Ajeeb Dastan Hai Yeh,Lata Mangeshkar
+1905,Kumar Sanu,Bollywood,9.8,Dekha Hai Pehli Baar,Kumar Sanu
+1906,Neha Kakkar,Bollywood,9.8,Kar Gayi Chull,Neha Kakkar
+1907,A.R. Rahman,Bollywood,9.9,Jai Ho,A.R. Rahman
+1908,Ed Sheeran,Hollywood,9.9,Shape of You,Ed Sheeran
+1909,Taylor Swift,Hollywood,9.9,All Too Well,Taylor Swift
+1910,Billie Eilish,Hollywood,9.9,Therefore I Am,Billie Eilish
+1911,Ariana Grande,Hollywood,9.9,Dangerous Woman,Ariana Grande
+1912,Shawn Mendes,Hollywood,9.9,Señorita,Shawn Mendes
+1913,Dua Lipa,Hollywood,9.9,Physical,Dua Lipa
+1914,Rihanna,Hollywood,9.9,Umbrella,Rihanna
+1915,Bruno Mars,Hollywood,9.9,Just the Way You Are,Bruno Mars
+1916,Katy Perry,Hollywood,9.9,Firework,Katy Perry
+1917,Drake,Hollywood,9.9,Hotline Bling,Drake
+1918,Arijit Singh,Bollywood,9.9,Tum Hi Ho,Arijit Singh
+1919,Shreya Ghoshal,Bollywood,9.9,Deewani Mastani,Shreya Ghoshal
+1920,Sonu Nigam,Bollywood,9.9,Kal Ho Naa Ho,Sonu Nigam
+1921,Lata Mangeshkar,Bollywood,9.9,Lag Jaa Gale,Lata Mangeshkar
+1922,Kumar Sanu,Bollywood,9.8,Pehla Nasha,Kumar Sanu
+1923,Neha Kakkar,Bollywood,9.8,Mile Ho Tum,Neha Kakkar
+1924,A.R. Rahman,Bollywood,9.9,Tere Bina,A.R. Rahman
+1925,Ed Sheeran,Hollywood,9.9,Castle on the Hill,Ed Sheeran
+1926,Taylor Swift,Hollywood,9.9,You Belong with Me,Taylor Swift
+1927,Billie Eilish,Hollywood,9.9,Bury a Friend,Billie Eilish
+1928,Ariana Grande,Hollywood,9.9,Into You,Ariana Grande
+1929,Shawn Mendes,Hollywood,9.9,Stitches,Shawn Mendes
+1930,Dua Lipa,Hollywood,9.9,New Rules,Dua Lipa
+1931,Rihanna,Hollywood,9.9,Diamonds,Rihanna
+1932,Bruno Mars,Hollywood,9.9,24K Magic,Bruno Mars
+1933,Katy Perry,Hollywood,9.9,Teenage Dream,Katy Perry
+1934,Drake,Hollywood,9.9,God's Plan,Drake
+1935,Arijit Singh,Bollywood,9.9,Channa Mereya,Arijit Singh
+1936,Shreya Ghoshal,Bollywood,9.9,Tumi Hi Ho,Shreya Ghoshal
+1937,Sonu Nigam,Bollywood,9.9,Kal Ho Naa Ho,Sonu Nigam
+1938,Lata Mangeshkar,Bollywood,9.9,Agar Tum Mil Jao,Lata Mangeshkar
+1939,Kumar Sanu,Bollywood,9.8,Dil Hai Ke Manta Nahin,Kumar Sanu
+1940,Neha Kakkar,Bollywood,9.8,Aao Raja,Neha Kakkar
+1941,A.R. Rahman,Bollywood,9.9,Tere Bina,A.R. Rahman
+1942,Ed Sheeran,Hollywood,9.9,Perfect,Ed Sheeran
+1943,Taylor Swift,Hollywood,9.9,Look What You Made Me Do,Taylor Swift
+1944,Billie Eilish,Hollywood,9.9,When the Party's Over,Billie Eilish
+1945,Ariana Grande,Hollywood,9.9,"Thank U, Next",Ariana Grande
+1946,Shawn Mendes,Hollywood,9.9,There's Nothing Holding Me Back,Shawn Mendes
+1947,Dua Lipa,Hollywood,9.9,Physical,Dua Lipa
+1948,Rihanna,Hollywood,9.9,Umbrella,Rihanna
+1949,Bruno Mars,Hollywood,9.9,Uptown Funk,Bruno Mars
+1950,Katy Perry,Hollywood,9.9,Dark Horse,Katy Perry
+1951,Arijit Singh,Bollywood,9.9,Raabta,Arijit Singh
+1952,Shreya Ghoshal,Bollywood,9.9,Tumi Hi Ho,Shreya Ghoshal
+1953,Sonu Nigam,Bollywood,9.9,Kal Ho Naa Ho,Sonu Nigam
+1954,Lata Mangeshkar,Bollywood,9.9,Pyaar Kiya To Darna Kya,Lata Mangeshkar
+1955,Kumar Sanu,Bollywood,9.8,Dil Hai Ke Manta Nahin,Kumar Sanu
+1956,Neha Kakkar,Bollywood,9.8,Aao Raja,Neha Kakkar
+1957,A.R. Rahman,Bollywood,9.9,Tere Bina,A.R. Rahman
+1958,Ed Sheeran,Hollywood,9.9,Shape of You,Ed Sheeran
+1959,Taylor Swift,Hollywood,9.9,You Belong with Me,Taylor Swift
+1960,Billie Eilish,Hollywood,9.9,Bad Guy,Billie Eilish
+1961,Ariana Grande,Hollywood,9.9,Into You,Ariana Grande
+1962,Shawn Mendes,Hollywood,9.9,Stitches,Shawn Mendes
+1963,Dua Lipa,Hollywood,9.9,New Rules,Dua Lipa
+1964,Rihanna,Hollywood,9.9,Diamonds,Rihanna
+1965,Bruno Mars,Hollywood,9.9,Just the Way You Are,Bruno Mars
+1966,Katy Perry,Hollywood,9.9,Roar,Katy Perry
+1967,Drake,Hollywood,9.9,Hotline Bling,Drake
+1968,Arijit Singh,Bollywood,9.9,Tum Hi Ho,Arijit Singh
+1969,Shreya Ghoshal,Bollywood,9.9,Agar Tum Mil Jao,Shreya Ghoshal
+1970,Sonu Nigam,Bollywood,9.9,Pehla Nasha,Sonu Nigam
+1971,Lata Mangeshkar,Bollywood,9.9,Lag Ja Gale,Lata Mangeshkar
+1972,Kumar Sanu,Bollywood,9.8,Tujhe Dekha To,Kumar Sanu
+1973,Neha Kakkar,Bollywood,9.8,Mile Ho Tum,Neha Kakkar
+1974,A.R. Rahman,Bollywood,9.9,Jai Ho,A.R. Rahman
+1975,Ed Sheeran,Hollywood,9.9,Castle on the Hill,Ed Sheeran
+1976,Taylor Swift,Hollywood,9.9,Style,Taylor Swift
+1977,Billie Eilish,Hollywood,9.9,When the Party's Over,Billie Eilish
+1978,Ariana Grande,Hollywood,9.9,No Tears Left to Cry,Ariana Grande
+1979,Shawn Mendes,Hollywood,9.9,In My Blood,Shawn Mendes
+1980,Dua Lipa,Hollywood,9.9,Levitating,Dua Lipa
+1981,Rihanna,Hollywood,9.9,We Found Love,Rihanna
+1982,Bruno Mars,Hollywood,9.9,Just the Way You Are,Bruno Mars
+1983,Katy Perry,Hollywood,9.9,Teenage Dream,Katy Perry
+1984,Drake,Hollywood,9.9,One Dance,Drake
+1985,Arijit Singh,Bollywood,9.9,Raabta,Arijit Singh
+1986,Shreya Ghoshal,Bollywood,9.9,Tumi Hi Ho,Shreya Ghoshal
+1987,Sonu Nigam,Bollywood,9.9,Suraj Hua Maddham,Sonu Nigam
+1988,Lata Mangeshkar,Bollywood,9.9,Agar Tum Mil Jao,Lata Mangeshkar
+1989,Kumar Sanu,Bollywood,9.8,Pehla Nasha,Kumar Sanu
+1990,Neha Kakkar,Bollywood,9.8,Mile Ho Tum,Neha Kakkar
+1991,A.R. Rahman,Bollywood,9.9,Jai Ho,A.R. Rahman
+1992,Ed Sheeran,Hollywood,9.9,Shape of You,Ed Sheeran
+1993,Taylor Swift,Hollywood,9.9,You Belong with Me,Taylor Swift
+1994,Billie Eilish,Hollywood,9.9,Bad Guy,Billie Eilish
+1995,Ariana Grande,Hollywood,9.9,Into You,Ariana Grande
+1996,Shawn Mendes,Hollywood,9.9,Stitches,Shawn Mendes
+1997,Dua Lipa,Hollywood,9.9,New Rules,Dua Lipa
+1998,Rihanna,Hollywood,9.9,Diamonds,Rihanna
+1999,Bruno Mars,Hollywood,9.9,Just the Way You Are,Bruno Mars
+2000,Katy Perry,Hollywood,9.9,Roar,Katy Perry
+2001,Arijit Singh,Bollywood,9.9,Tum Hi Ho,Arijit Singh
+2002,Shreya Ghoshal,Bollywood,9.9,Saans,Shreya Ghoshal
+2003,Sonu Nigam,Bollywood,9.9,Kal Ho Naa Ho,Sonu Nigam
+2004,Lata Mangeshkar,Bollywood,9.9,Lag Jaa Gale,Lata Mangeshkar
+2005,Kumar Sanu,Bollywood,9.8,Pehla Nasha,Kumar Sanu
+2006,Neha Kakkar,Bollywood,9.8,Mile Ho Tum,Neha Kakkar
+2007,A.R. Rahman,Bollywood,9.9,Jai Ho,A.R. Rahman
+2008,Ed Sheeran,Hollywood,9.9,Castle on the Hill,Ed Sheeran
+2009,Taylor Swift,Hollywood,9.9,Shake It Off,Taylor Swift
+2010,Billie Eilish,Hollywood,9.9,Everything I Wanted,Billie Eilish
+2011,Ariana Grande,Hollywood,9.9,"Thank U, Next",Ariana Grande
+2012,Shawn Mendes,Hollywood,9.9,Señorita,Shawn Mendes
+2013,Dua Lipa,Hollywood,9.9,Levitating,Dua Lipa
+2014,Rihanna,Hollywood,9.9,Umbrella,Rihanna
+2015,Bruno Mars,Hollywood,9.9,24K Magic,Bruno Mars
+2016,Katy Perry,Hollywood,9.9,Firework,Katy Perry
+2017,Drake,Hollywood,9.9,Hotline Bling,Drake
+2018,Diljit Dosanjh,Punjabi,9.3,Do You Know,Diljit Dosanjh
+2019,Diljit Dosanjh,Punjabi,9.2,Laembadgini,Diljit Dosanjh
+2020,Diljit Dosanjh,Punjabi,9.5,5 Taara,Diljit Dosanjh
+2021,Diljit Dosanjh,Punjabi,9.1,Putt Jatt Da,Diljit Dosanjh
+2022,Diljit Dosanjh,Punjabi,9.6,Patiala Peg,Diljit Dosanjh
+2023,Diljit Dosanjh,Punjabi,9.4,Proper Patola,Diljit Dosanjh
+2024,Diljit Dosanjh,Punjabi,9.3,Raat Di Gedi,Diljit Dosanjh
+2025,Diljit Dosanjh,Punjabi,9.2,El Sueno,Diljit Dosanjh
+2026,Diljit Dosanjh,Punjabi,9.5,Clash,Diljit Dosanjh
+2027,Diljit Dosanjh,Punjabi,9.3,Chauffeur,Diljit Dosanjh
+2028,Diljit Dosanjh,Punjabi,9.1,G.O.A.T,Diljit Dosanjh
+2029,Diljit Dosanjh,Punjabi,9.4,Born to Shine,Diljit Dosanjh
+2030,Diljit Dosanjh,Punjabi,9.6,Lover,Diljit Dosanjh
+2031,Diljit Dosanjh,Punjabi,9.3,Vibe,Diljit Dosanjh
+2032,Diljit Dosanjh,Punjabi,9.5,Black & White,Diljit Dosanjh
+2033,Diljit Dosanjh,Punjabi,9.1,Welcome to My Hood,Diljit Dosanjh
+2034,Diljit Dosanjh,Punjabi,9.4,Suviyan,Diljit Dosanjh
+2035,Diljit Dosanjh,Punjabi,9.5,Umbrella,Diljit Dosanjh
+2036,Diljit Dosanjh,Punjabi,9.3,Track Suit,Diljit Dosanjh
+2037,Diljit Dosanjh,Punjabi,9.2,Ikk Kudi,Diljit Dosanjh
+2038,Diljit Dosanjh,Punjabi,9.4,Ishq Di Baajiyan,Diljit Dosanjh
+2039,Diljit Dosanjh,Punjabi,9.3,Jind Mahi,Diljit Dosanjh
+2040,Diljit Dosanjh,Punjabi,9.6,Dil Todeya,Diljit Dosanjh
+2041,Diljit Dosanjh,Punjabi,9.5,Happy Birthday,Diljit Dosanjh
+2042,Diljit Dosanjh,Punjabi,9.2,Chal Mera Putt,Diljit Dosanjh
+2043,Diljit Dosanjh,Punjabi,9.3,Tera Ni,Diljit Dosanjh
+2044,Diljit Dosanjh,Punjabi,9.4,Gabru,Diljit Dosanjh
+2045,Diljit Dosanjh,Punjabi,9.5,Punjab Bolda,Diljit Dosanjh
+2046,Diljit Dosanjh,Punjabi,9.6,Rangrut,Diljit Dosanjh
+2047,Diljit Dosanjh,Punjabi,9.3,Desi Daru,Diljit Dosanjh
